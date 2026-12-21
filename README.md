@@ -12,7 +12,7 @@
 [![Last commit](https://img.shields.io/github/last-commit/markheydon/meaty-times/main?style=flat-square)](https://github.com/markheydon/meaty-times/commits/main/)
 
 [![Blazor Server](https://img.shields.io/badge/Blazor-Server-512BD4?logo=blazor&logoColor=white)](https://dotnet.microsoft.com/apps/aspnet/web-apps/blazor)
-[![.NET Aspire](https://img.shields.io/badge/.NET%20Aspire-13.5-512BD4?logo=dotnet)](https://aspire.dev/)
+[![.NET Aspire](https://img.shields.io/badge/.NET%20Aspire-17.0.2-512BD4?logo=dotnet)](https://aspire.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-v4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![xUnit](https://img.shields.io/badge/xUnit-v3-2E9AE2?logo=xunit&logoColor=white)](https://xunit.net/)
 [![Dependabot](https://img.shields.io/badge/dependabot-enabled-025E8C?logo=dependabot&logoColor=white)](.github/dependabot.yml)
@@ -28,9 +28,7 @@ MeatyTimes is a simple cooking assistant for roasting joints of meat. It turns m
 
 ## Project Name and Description
 
-MeatyTimes is a lightweight web app for home cooks who want reliable roasting guidance without searching cookbooks or the web. The current scope is centred on the roast calculator experience described in [specs/001-roast-calculator/spec.md](specs/001-roast-calculator/spec.md): support for beef, lamb, pork, chicken, and gammon; weight-based calculations; doneness handling where appropriate; and a responsive experience for mobile, tablet, and desktop.
-
-Later features add an input summary above results so instructions stay tied to the last calculation ([specs/002-result-input-summary](specs/002-result-input-summary)) and a refreshed calculator UI with a light teal-and-white layout ([specs/003-calculator-ui-refresh](specs/003-calculator-ui-refresh)).
+MeatyTimes is a lightweight web app for home cooks who want reliable roasting guidance without searching cookbooks or the web. Scope and intent: [SCOPE.md](SCOPE.md) and [GOALS.md](GOALS.md). The roast calculator ([specs/001-roast-calculator/spec.md](specs/001-roast-calculator/spec.md)) supports beef, lamb, pork, chicken, and gammon; weight-based calculations; doneness where appropriate; an input summary above results ([specs/002-result-input-summary](specs/002-result-input-summary)); and a responsive light teal-and-white UI ([specs/003-calculator-ui-refresh](specs/003-calculator-ui-refresh)).
 
 ## Technology Stack
 
@@ -45,21 +43,21 @@ MeatyTimes is built with a modern .NET web stack:
 
 Key package versions currently in use include:
 
-- Aspire Hosting Azure App Containers: 13.6.0
+- Aspire SDK / hosting packages: 17.0.2
 - Tailwind CSS v4 standalone CLI (no Node/npm) at `tools/tailwind/tailwindcss`
-- xUnit v3: 4.0.0
-- bunit: 2.9.0
+- xUnit v3: 4.0.4
+- bunit: 2.15.2
 - NSubstitute: 5.3.0
-- OpenTelemetry packages: 1.18.0
+- OpenTelemetry packages: 1.22.0
 
 ## Project Architecture
 
 The repository is organised as a single-container Aspire app:
 
-- [src/MeatyTimes.AppHost](src/MeatyTimes.AppHost) — Aspire orchestration for the web UI and shared defaults
-- [src/MeatyTimes.Core](src/MeatyTimes.Core) — domain models, cooking rules, and the calculation engine
-- [src/MeatyTimes.Web](src/MeatyTimes.Web) — Blazor Server UI with Tailwind CSS (calls Core in-process)
-- [src/MeatyTimes.ServiceDefaults](src/MeatyTimes.ServiceDefaults) — OpenTelemetry and health-check defaults
+- [src/MeatyTimes.AppHost](src/MeatyTimes.AppHost) - Aspire orchestration for the web UI and shared defaults
+- [src/MeatyTimes.Core](src/MeatyTimes.Core) - domain models, cooking rules, and the calculation engine
+- [src/MeatyTimes.Web](src/MeatyTimes.Web) - Blazor Server UI with Tailwind CSS (calls Core in-process)
+- [src/MeatyTimes.ServiceDefaults](src/MeatyTimes.ServiceDefaults) - OpenTelemetry and health-check defaults
 
 The design and contracts for this architecture live under [specs/001-roast-calculator](specs/001-roast-calculator), including the implementation plan, [data model](specs/001-roast-calculator/data-model.md), and [API/UI contracts](specs/001-roast-calculator/contracts/).
 
@@ -69,7 +67,7 @@ The design and contracts for this architecture live under [specs/001-roast-calcu
 
 - .NET SDK 10.0.300 or newer (matching [global.json](global.json))
 - The [Aspire CLI](https://aspire.dev/docs/get-started/install-cli/) is recommended for the full local experience
-- A trusted ASP.NET Core HTTPS dev certificate — required because the AppHost health-checks `webfrontend` over HTTPS. If startup hangs, run `dotnet dev-certs https --trust`.
+- A trusted ASP.NET Core HTTPS dev certificate - required because the AppHost health-checks `webfrontend` over HTTPS. If startup hangs, run `dotnet dev-certs https --trust`.
 
 ### Run locally
 
@@ -85,23 +83,23 @@ Tailwind CSS is built automatically on `MeatyTimes.Web` build via the standalone
 
 ## Project Structure
 
-- [src](src) — application projects for the AppHost, web UI, core logic, and shared defaults
-- [tests](tests) — [MeatyTimes.Core.Tests](tests/MeatyTimes.Core.Tests) (domain unit tests) and [MeatyTimes.Web.Tests](tests/MeatyTimes.Web.Tests) (Blazor component tests)
-- [specs](specs) — Spec Kit feature specifications, plans, and quickstarts
-  - [001-roast-calculator](specs/001-roast-calculator) — core calculator
-  - [002-result-input-summary](specs/002-result-input-summary) — input summary on results
-  - [003-calculator-ui-refresh](specs/003-calculator-ui-refresh) — visual UI migration
-- [docs](docs) — end-user documentation (GitHub Pages at [meatytimes.markheydon.me.uk](https://meatytimes.markheydon.me.uk/))
-- [docs-internal](docs-internal) — contributor and developer documentation
-- [.specify](.specify) — project [constitution](.specify/memory/constitution.md) and Spec Kit configuration
-- [.github](.github) — CI/CD workflows, Dependabot, and repository automation
+- [src](src) - application projects for the AppHost, web UI, core logic, and shared defaults
+- [tests](tests) - [MeatyTimes.Core.Tests](tests/MeatyTimes.Core.Tests) (domain unit tests) and [MeatyTimes.Web.Tests](tests/MeatyTimes.Web.Tests) (Blazor component tests)
+- [specs](specs) - Spec Kit feature specifications, plans, and quickstarts
+  - [001-roast-calculator](specs/001-roast-calculator) - core calculator
+  - [002-result-input-summary](specs/002-result-input-summary) - input summary on results
+  - [003-calculator-ui-refresh](specs/003-calculator-ui-refresh) - visual UI migration
+- [docs](docs) - end-user documentation (GitHub Pages at [meatytimes.markheydon.me.uk](https://meatytimes.markheydon.me.uk/))
+- [docs-internal](docs-internal) - contributor and developer documentation
+- [.specify](.specify) - project [constitution](.specify/memory/constitution.md) and Spec Kit configuration
+- [.github](.github) - CI/CD workflows, Dependabot, and repository automation
 
 ## Key Features
 
 - Roast instruction calculation for beef, lamb, pork, chicken, and gammon
 - Doneness selection where applicable, with food-safe defaults for poultry, pork, and gammon
 - Serve-at backwards scheduling for planned meal timing
-- Input summary above results showing which meat, weight, and doneness a calculation used — stable while the form is edited
+- Input summary above results showing which meat, weight, and doneness a calculation used - stable while the form is edited
 - Responsive Tailwind CSS UI with a light teal-and-white calculator layout; Celsius primary with Fahrenheit equivalents in results
 - No accounts, history, or persistence required for the primary calculate flow
 
@@ -113,7 +111,7 @@ Feature work in this repository can follow the Spec Kit workflow:
 - Spec Kit feature branches use `NNN-short-name` numbering (see [.specify/extensions/git/](.specify/extensions/git/))
 - The [constitution](.specify/memory/constitution.md) (v2.0.0) sets binding quality gates across eight principles: separation of concerns, architectural discipline, testability, explicit error handling, user-facing consistency, security by design, traceability, and code quality
 
-Contributors do not need Spec Kit — a well-described pull request is enough. See [CONTRIBUTING.md](CONTRIBUTING.md).
+Contributors do not need Spec Kit - a well-described pull request is enough. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 Stack-specific conventions live in [docs-internal/tech-stack.md](docs-internal/tech-stack.md).
 

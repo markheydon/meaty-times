@@ -4,7 +4,7 @@
 
 **Prerequisites**: plan.md, spec.md, research.md, data-model.md, contracts/, quickstart.md
 
-**Tests**: Included — constitution Principle III (NON-NEGOTIABLE) requires unit tests for cooking-critical calculation logic. Tests MUST be written first and fail before implementation (red-green-refactor).
+**Tests**: Included - constitution Principle III (NON-NEGOTIABLE) requires unit tests for cooking-critical calculation logic. Tests MUST be written first and fail before implementation (red-green-refactor).
 
 **Organization**: Tasks grouped by user story for independent implementation and testing.
 
@@ -49,7 +49,7 @@
 - [x] T011 Register CookingRuleLoader as singleton and add ProblemDetails error handling in src/MeatyTimes.ApiService/Program.cs
 - [x] T012 Create roast endpoint scaffold with route group prefix /api in src/MeatyTimes.ApiService/Endpoints/RoastEndpoints.cs
 
-**Checkpoint**: Foundation ready — domain types, rules, and API scaffold in place
+**Checkpoint**: Foundation ready - domain types, rules, and API scaffold in place
 
 ---
 
@@ -57,7 +57,7 @@
 
 **Goal**: Home cook selects meat type, weight, and doneness (where applicable) and receives step-by-step roasting instructions with temperatures, phased durations, resting time, and total preparation time.
 
-**Independent Test**: Open `/`, select Beef, enter 2.0 kg, choose Medium, click Calculate — results show initial temperature, phased durations, total cooking, resting, and total preparation within 3 seconds. See quickstart Scenario 1.
+**Independent Test**: Open `/`, select Beef, enter 2.0 kg, choose Medium, click Calculate - results show initial temperature, phased durations, total cooking, resting, and total preparation within 3 seconds. See quickstart Scenario 1.
 
 ### Tests for User Story 1 ⚠️
 
@@ -80,7 +80,7 @@
 - [x] T024 [US1] Register RoastApiClient HttpClient and map roast page as home route in src/MeatyTimes.Web/Program.cs
 - [x] T025 [US1] Add API integration test for POST /api/roast/calculate in tests/MeatyTimes.Tests/RoastApiTests.cs
 
-**Checkpoint**: User Story 1 fully functional — calculate flow works end-to-end via UI and API
+**Checkpoint**: User Story 1 fully functional - calculate flow works end-to-end via UI and API
 
 ---
 
@@ -88,7 +88,7 @@
 
 **Goal**: Home cook enters a target serving time and receives a backwards schedule with start cooking, temperature change, removal, and resting milestones.
 
-**Independent Test**: After calculating beef 2 kg medium, enter a serving time 2+ hours ahead, click Plan — schedule shows all milestones in correct order. See quickstart Scenario 5.
+**Independent Test**: After calculating beef 2 kg medium, enter a serving time 2+ hours ahead, click Plan - schedule shows all milestones in correct order. See quickstart Scenario 5.
 
 ### Tests for User Story 2 ⚠️
 
@@ -113,7 +113,7 @@
 
 **Goal**: Calculate-and-display workflow is comfortable on mobile, tablet, and desktop without horizontal scrolling or clipped content.
 
-**Independent Test**: Set viewport to 375×667, complete calculate flow — all inputs and results readable without horizontal scroll. See quickstart Scenario 7.
+**Independent Test**: Set viewport to 375×667, complete calculate flow - all inputs and results readable without horizontal scroll. See quickstart Scenario 7.
 
 ### Implementation for User Story 3
 
@@ -143,8 +143,8 @@
 
 ### Phase Dependencies
 
-- **Setup (Phase 1)**: No dependencies — start immediately
-- **Foundational (Phase 2)**: Depends on Phase 1 — **BLOCKS all user stories**
+- **Setup (Phase 1)**: No dependencies - start immediately
+- **Foundational (Phase 2)**: Depends on Phase 1 - **BLOCKS all user stories**
 - **User Story 1 (Phase 3)**: Depends on Phase 2
 - **User Story 2 (Phase 4)**: Depends on Phase 2 and T017 (RoastCalculator / CookingResult)
 - **User Story 3 (Phase 5)**: Depends on Phase 3 (UI components exist to make responsive)
@@ -152,9 +152,9 @@
 
 ### User Story Dependencies
 
-- **US1 (P1)**: Starts after Foundational — no dependency on US2/US3
-- **US2 (P2)**: Starts after Foundational + RoastCalculator (T017) — builds on US1 results but API/UI independently testable
-- **US3 (P3)**: Starts after US1 UI exists (T021–T023) — layout polish only
+- **US1 (P1)**: Starts after Foundational - no dependency on US2/US3
+- **US2 (P2)**: Starts after Foundational + RoastCalculator (T017) - builds on US1 results but API/UI independently testable
+- **US3 (P3)**: Starts after US1 UI exists (T021–T023) - layout polish only
 
 ### Within Each User Story
 
@@ -224,6 +224,6 @@ With multiple developers after Foundational:
 
 - V1 meats: beef, lamb, pork, chicken, gammon (gammon replaces turkey per plan.md)
 - Doneness: Rare, Medium, WellDone for beef/lamb only
-- All cooking logic lives in MeatyTimes.Core — never duplicate in Web or ApiService
+- All cooking logic lives in MeatyTimes.Core - never duplicate in Web or ApiService
 - Code comments required on all calculation logic per constitution Principle VIII
 - Commit after each task or logical group

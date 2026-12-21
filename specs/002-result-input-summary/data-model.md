@@ -41,7 +41,7 @@ From `RoastService` view DTOs. Catalog metadata for label resolution.
 
 ---
 
-### CalculationInputSummary (presentation — new)
+### CalculationInputSummary (presentation - new)
 
 Read-only view derived at render time from `RoastInputModel` + `MeatTypeDto` lookup. Not serialized or stored separately.
 
@@ -70,7 +70,7 @@ The pair of `_lastInput` + `_result` on `RoastCalculator.razor` after a successf
 
 ---
 
-### CookingResultDto (existing — unchanged)
+### CookingResultDto (existing - unchanged)
 
 Instruction payload from API. Displayed below the input summary.
 
@@ -110,7 +110,7 @@ Instruction payload from API. Displayed below the input summary.
 
 ## Validation Rules
 
-No new validation rules. Existing API validation applies to calculate requests. The summary never validates user input — it only displays a prior successful submission.
+No new validation rules. Existing API validation applies to calculate requests. The summary never validates user input - it only displays a prior successful submission.
 
 ---
 
@@ -120,7 +120,7 @@ No new validation rules. Existing API validation applies to calculate requests. 
 
 | Parameter | Type | Required when `Result` set |
 |-----------|------|---------------------------|
-| `Result` | `CookingResultDto?` | — |
+| `Result` | `CookingResultDto?` | - |
 | `Input` | `RoastInputModel?` | Yes (must match last successful calculate) |
 | `Meats` | `IReadOnlyList<MeatTypeDto>` | Yes (for display name and doneness visibility) |
 

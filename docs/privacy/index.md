@@ -1,6 +1,6 @@
 ---
 title: Privacy
-description: Privacy statement for Meaty Times — a free, open-source hobby project.
+description: Privacy statement for Meaty Times - a free, open-source hobby project.
 permalink: /privacy/
 ---
 

@@ -15,6 +15,7 @@ This folder is the **published source** for the Meaty Times end-user documentati
 | Location | Purpose |
 |----------|---------|
 | [`docs-internal/`](../docs-internal/) | Internal developer documentation |
+| [`GOALS.md`](../GOALS.md), [`SCOPE.md`](../SCOPE.md) | Product intent and boundaries for contributors |
 | [`README.md`](../README.md) | Repository overview and local development |
 | [`CONTRIBUTING.md`](../CONTRIBUTING.md) | How to contribute |
 | [`specs/`](../specs/) | Feature specifications and plans |
@@ -23,7 +24,7 @@ This folder is the **published source** for the Meaty Times end-user documentati
 
 You can preview the site with native Ruby or inside a Linux container (recommended on Windows when Ruby install or IT policy gets in the way).
 
-### Option A — Podman (recommended on Windows)
+### Option A - Podman (recommended on Windows)
 
 Requires [Podman](https://podman.io/). Gems install inside a Linux container, so you do not need Ruby on the host and you avoid Windows-specific Bundler path issues.
 
@@ -37,7 +38,7 @@ From the repository root:
 .\scripts\Start-JekyllDocsSite.ps1 -BuildOnly
 ```
 
-Stop the preview server with `Ctrl+C`. Wait for `Server running...` in the console before opening the URL — the first run installs gems and can take a minute.
+Stop the preview server with `Ctrl+C`. Wait for `Server running...` in the console before opening the URL - the first run installs gems and can take a minute.
 
 If you have a Compose provider installed (`podman-compose` or Docker Compose), you can alternatively use [`compose.yml`](compose.yml) from this directory:
 
@@ -51,7 +52,7 @@ The container uses `ruby:3.3-bookworm`, your `Gemfile` / `Gemfile.lock`, and the
 
 If the browser reports **connection refused**, check that the container is still running (`podman ps`) and that you waited for Jekyll to finish starting. The preview binds to `127.0.0.1` on the host port (not only inside the Podman VM).
 
-### Option B — Native Ruby
+### Option B - Native Ruby
 
 From this directory:
 

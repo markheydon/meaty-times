@@ -115,7 +115,7 @@ Optional: enable required reviewers on `production` before granting deploy acces
 After a successful deploy:
 
 1. Note the Container App FQDN from the workflow output or Azure portal.
-2. Smoke-check the health endpoints (see [Health endpoints](#health-endpoints) below). Cold start after scale-to-zero is expected — retry if the first request times out.
+2. Smoke-check the health endpoints (see [Health endpoints](#health-endpoints) below). Cold start after scale-to-zero is expected - retry if the first request times out.
 
 ### Health endpoints
 
@@ -123,8 +123,8 @@ After a successful deploy:
 
 | Endpoint | Purpose |
 | --- | --- |
-| `GET /health` | Readiness — all registered health checks must pass |
-| `GET /alive` | Liveness — checks tagged `live` only (the built-in `self` check) |
+| `GET /health` | Readiness - all registered health checks must pass |
+| `GET /alive` | Liveness - checks tagged `live` only (the built-in `self` check) |
 
 Both return `200` with a `Healthy` body when checks pass. Example:
 
@@ -133,7 +133,7 @@ curl -sf "https://<fqdn>/health"
 curl -sf "https://<fqdn>/alive"
 ```
 
-If either returns **404**, the deployed revision predates health endpoint mapping in production — redeploy after merging the fix.
+If either returns **404**, the deployed revision predates health endpoint mapping in production - redeploy after merging the fix.
 
 ## Deploy locally
 

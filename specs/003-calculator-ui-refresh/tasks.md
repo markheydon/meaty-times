@@ -4,7 +4,7 @@
 
 **Prerequisites**: plan.md, spec.md, research.md, data-model.md, contracts/ui-contract.md, quickstart.md
 
-**Tests**: Included — plan.md and quickstart.md specify bUnit component tests and `RoastDisplayFormatting` unit tests. No Playwright. Core tests unchanged.
+**Tests**: Included - plan.md and quickstart.md specify bUnit component tests and `RoastDisplayFormatting` unit tests. No Playwright. Core tests unchanged.
 
 **Organization**: Tasks grouped by user story for independent implementation and testing.
 
@@ -46,11 +46,11 @@
 - [x] T009 [P] Extend `src/MeatyTimes.Web/Components/Roast/RoastDisplayFormatting.cs` with `FormatTemperatureFahrenheit(int celsius)` (nearest 5 °F) and `FormatDurationCompact(int minutes)` per `specs/003-calculator-ui-refresh/data-model.md`
 - [x] T010 [P] Add unit tests for °F conversion and compact duration formatting in `tests/MeatyTimes.Web.Tests/RoastDisplayFormattingTests.cs`
 - [x] T011 Create `src/MeatyTimes.Web/Components/Layout/AppHeader.razor` with logo, MeatyTimes brand, and destination slots (Calculator active; History, Guides, About visible but non-working) per `specs/003-calculator-ui-refresh/contracts/ui-contract.md`
-- [x] T012 Rewrite `src/MeatyTimes.Web/Components/Layout/MainLayout.razor` to use `AppHeader`, light page background, and main content area — remove `MudAppBar`, `MudDrawer`, `MudLayout`, and `NavMenu` usage
+- [x] T012 Rewrite `src/MeatyTimes.Web/Components/Layout/MainLayout.razor` to use `AppHeader`, light page background, and main content area - remove `MudAppBar`, `MudDrawer`, `MudLayout`, and `NavMenu` usage
 - [x] T013 [P] Delete or retire unused `src/MeatyTimes.Web/Components/Layout/NavMenu.razor` if fully replaced by `AppHeader.razor`
 - [x] T014 [P] Restyle `src/MeatyTimes.Web/Components/Layout/ReconnectModal.razor` and `src/MeatyTimes.Web/Components/Layout/ReconnectModal.razor.css` with Tailwind-compatible classes while preserving reconnect behaviour
 
-**Checkpoint**: Foundation ready — MudBlazor removed, Tailwind builds, header shell in place
+**Checkpoint**: Foundation ready - MudBlazor removed, Tailwind builds, header shell in place
 
 ---
 
@@ -58,16 +58,16 @@
 
 **Goal**: Default calculator page matches the mockup at a glance: branded header, “Your Roast” card, “Roasting Instructions” card, teal-and-light palette, no drawer/dark chrome.
 
-**Independent Test**: Open `/` on desktop width before calculating — light page, header with Calculator active, two cards side by side, empty results chrome (heading only, no invented values). See quickstart Scenario 1.
+**Independent Test**: Open `/` on desktop width before calculating - light page, header with Calculator active, two cards side by side, empty results chrome (heading only, no invented values). See quickstart Scenario 1.
 
 ### Implementation for User Story 1
 
 - [x] T015 [US1] Rewrite `src/MeatyTimes.Web/Components/Pages/RoastCalculator.razor` to a two-column Tailwind grid (`form ~2/5`, `results ~3/5` on `md+`) with always-visible “Your Roast” and “Roasting Instructions” card chrome per `specs/003-calculator-ui-refresh/contracts/ui-contract.md`
 - [x] T016 [P] [US1] Apply mockup card treatments (white input card, cooler tinted results card, rounded corners, generous padding, icon-led section titles) via Tailwind classes on `RoastInputForm` and `RoastResultsDisplay` shells in `src/MeatyTimes.Web/Components/Roast/RoastInputForm.razor` and `src/MeatyTimes.Web/Components/Roast/RoastResultsDisplay.razor`
-- [x] T017 [US1] Ensure empty results state shows “Roasting Instructions” heading and supporting line only — no invented temperatures, times, or input summary in `src/MeatyTimes.Web/Components/Roast/RoastResultsDisplay.razor` per `specs/003-calculator-ui-refresh/data-model.md` visibility table
+- [x] T017 [US1] Ensure empty results state shows “Roasting Instructions” heading and supporting line only - no invented temperatures, times, or input summary in `src/MeatyTimes.Web/Components/Roast/RoastResultsDisplay.razor` per `specs/003-calculator-ui-refresh/data-model.md` visibility table
 - [x] T018 [P] [US1] Remove page-level Mud typography (`MudText`, `MudGrid`, `MudItem`, `MudProgressLinear`, `MudAlert`) from `src/MeatyTimes.Web/Components/Pages/RoastCalculator.razor`; replace with Tailwind alert/loading patterns
 
-**Checkpoint**: User Story 1 complete — page reads as the mockup before any calculation
+**Checkpoint**: User Story 1 complete - page reads as the mockup before any calculation
 
 ---
 
@@ -75,7 +75,7 @@
 
 **Goal**: Cooks enter meat type, weight (kg), doneness (when applicable), and request times via a restyled “Your Roast” card with native controls and one primary action.
 
-**Independent Test**: Complete a valid calculation using only the form — instructions appear without leaving the page; invalid weight shows actionable error. See quickstart Scenarios 2 and 5.
+**Independent Test**: Complete a valid calculation using only the form - instructions appear without leaving the page; invalid weight shows actionable error. See quickstart Scenarios 2 and 5.
 
 ### Tests for User Story 2 ⚠️
 
@@ -88,10 +88,10 @@
 
 - [x] T021 [US2] Rebuild `src/MeatyTimes.Web/Components/Roast/RoastInputForm.razor` with native `<select>` for meat and doneness, `<input type="number">` with visible `kg` suffix, helper text under fields, and full-width primary `<button>` labelled “Calculate Times” per `specs/003-calculator-ui-refresh/contracts/ui-contract.md`
 - [x] T022 [US2] Wire validation display (`WeightError`, `DonenessError`) to Tailwind field-level errors and an alert region in `src/MeatyTimes.Web/Components/Roast/RoastInputForm.razor` and `src/MeatyTimes.Web/Components/Pages/RoastCalculator.razor`
-- [x] T023 [US2] Preserve existing `OnCalculateRequested` callback and `RoastInputModel` meat/weight/doneness semantics in `src/MeatyTimes.Web/Components/Roast/RoastInputForm.razor` — no Core rule changes
+- [x] T023 [US2] Preserve existing `OnCalculateRequested` callback and `RoastInputModel` meat/weight/doneness semantics in `src/MeatyTimes.Web/Components/Roast/RoastInputForm.razor` - no Core rule changes
 - [x] T024 [US2] Disable “Calculate Times” while `IsLoading` and show in-progress feedback in `src/MeatyTimes.Web/Components/Roast/RoastInputForm.razor` and `src/MeatyTimes.Web/Components/Pages/RoastCalculator.razor`
 
-**Checkpoint**: User Story 2 complete — calculate workflow works in the new form
+**Checkpoint**: User Story 2 complete - calculate workflow works in the new form
 
 ---
 
@@ -99,24 +99,24 @@
 
 **Goal**: Results card uses icon-led rows, °C primary / °F secondary, compact durations, input summary snapshot, all phases + rest + totals, and estimate disclaimer.
 
-**Independent Test**: Calculate a multi-phase roast — summary, every phase, rest, totals, dual-unit temperatures, and disclaimer all visible; edit form without recalculating — summary unchanged. See quickstart Scenarios 2 and 3.
+**Independent Test**: Calculate a multi-phase roast - summary, every phase, rest, totals, dual-unit temperatures, and disclaimer all visible; edit form without recalculating - summary unchanged. See quickstart Scenarios 2 and 3.
 
 ### Tests for User Story 3 ⚠️
 
 > **NOTE: Write these tests FIRST, ensure they FAIL before implementation**
 
-- [x] T025 [P] [US3] Rewrite `tests/MeatyTimes.Web.Tests/RoastResultsDisplayTests.cs` without MudBlazor — assert summary labels/values, instruction heading, and empty snapshot behaviour per quickstart checklist
+- [x] T025 [P] [US3] Rewrite `tests/MeatyTimes.Web.Tests/RoastResultsDisplayTests.cs` without MudBlazor - assert summary labels/values, instruction heading, and empty snapshot behaviour per quickstart checklist
 - [x] T026 [P] [US3] Add test: each cooking phase renders as its own row (not collapsed) when `CookingResultDto` has multiple phases in `tests/MeatyTimes.Web.Tests/RoastResultsDisplayTests.cs`
 - [x] T027 [P] [US3] Add test: temperature rows show °C prominently and °F secondary via `RoastDisplayFormatting` in `tests/MeatyTimes.Web.Tests/RoastResultsDisplayTests.cs`
 
 ### Implementation for User Story 3
 
 - [x] T028 [US3] Rebuild `src/MeatyTimes.Web/Components/Roast/RoastResultsDisplay.razor` with icon-led instruction rows (one per `PhaseDto`), rest row, total cooking / total preparation rows, and estimate disclaimer per `specs/003-calculator-ui-refresh/contracts/ui-contract.md`
-- [x] T029 [US3] Render input summary (meat display name, `{0.0} kg`, conditional doneness) from snapshot `Input` + `Meats` above instruction rows in `src/MeatyTimes.Web/Components/Roast/RoastResultsDisplay.razor` — retain 002 semantics
+- [x] T029 [US3] Render input summary (meat display name, `{0.0} kg`, conditional doneness) from snapshot `Input` + `Meats` above instruction rows in `src/MeatyTimes.Web/Components/Roast/RoastResultsDisplay.razor` - retain 002 semantics
 - [x] T030 [US3] Apply `RoastDisplayFormatting.FormatTemperatureFahrenheit` and `FormatDurationCompact` to prominent result values in `src/MeatyTimes.Web/Components/Roast/RoastResultsDisplay.razor`
 - [x] T031 [US3] Use primary teal treatment for prominent values and secondary text for °F equivalents in `src/MeatyTimes.Web/Components/Roast/RoastResultsDisplay.razor` per `specs/003-calculator-ui-refresh/spec.md` FR-002/FR-008
 
-**Checkpoint**: User Stories 1–3 complete — full calculate-and-read path in the new design (MVP)
+**Checkpoint**: User Stories 1–3 complete - full calculate-and-read path in the new design (MVP)
 
 ---
 
@@ -131,10 +131,10 @@
 - [x] T032 [US4] Add optional `ServingTime` (`DateTimeOffset?`) to `RoastInputForm.RoastInputModel` in `src/MeatyTimes.Web/Components/Roast/RoastInputForm.razor` per `specs/003-calculator-ui-refresh/data-model.md`
 - [x] T033 [US4] Add optional native `<input type="datetime-local">` with helper text to `src/MeatyTimes.Web/Components/Roast/RoastInputForm.razor` per mockup
 - [x] T034 [US4] Update `HandleCalculate` in `src/MeatyTimes.Web/Components/Pages/RoastCalculator.razor` to call `RoastService.PlanSchedule` when `ServingTime` is set (after successful `Calculate`), removing the separate Plan button flow
-- [x] T035 [US4] Restyle `src/MeatyTimes.Web/Components/Roast/ServeAtPlanner.razor` as schedule milestone display inside the results column (achievable milestones, unachievable warning, errors) — remove duplicate serve-at input controls
+- [x] T035 [US4] Restyle `src/MeatyTimes.Web/Components/Roast/ServeAtPlanner.razor` as schedule milestone display inside the results column (achievable milestones, unachievable warning, errors) - remove duplicate serve-at input controls
 - [x] T036 [US4] Preserve prior instruction snapshot on schedule failure in `src/MeatyTimes.Web/Components/Pages/RoastCalculator.razor` per `specs/003-calculator-ui-refresh/data-model.md` state transitions
 
-**Checkpoint**: User Story 4 complete — serve-at relocated without capability loss
+**Checkpoint**: User Story 4 complete - serve-at relocated without capability loss
 
 ---
 
@@ -142,7 +142,7 @@
 
 **Goal**: Two-card layout stacks on narrow viewports; side-by-side on wide; no horizontal scroll; header remains usable.
 
-**Independent Test**: Complete calculate at ~375px and desktop widths — cards stack/readable on mobile, side-by-side on desktop; Calculate Times reachable. See quickstart Scenario 6.
+**Independent Test**: Complete calculate at ~375px and desktop widths - cards stack/readable on mobile, side-by-side on desktop; Calculate Times reachable. See quickstart Scenario 6.
 
 ### Implementation for User Story 5
 
@@ -150,7 +150,7 @@
 - [x] T038 [P] [US5] Ensure instruction rows and summary do not overflow horizontally on narrow viewports in `src/MeatyTimes.Web/Components/Roast/RoastResultsDisplay.razor`
 - [x] T039 [P] [US5] Make `AppHeader` destinations wrap or compress without hiding Calculator or the logo on narrow widths in `src/MeatyTimes.Web/Components/Layout/AppHeader.razor`
 
-**Checkpoint**: User Story 5 complete — kitchen-friendly responsive layout
+**Checkpoint**: User Story 5 complete - kitchen-friendly responsive layout
 
 ---
 
@@ -158,7 +158,7 @@
 
 **Goal**: Header reserves future destinations without working History/Guides/About pages; no Save to History; generic tip strip.
 
-**Independent Test**: Inspect header and results — only Calculator works; no save action; tip does not show misleading internal-temp ranges. See quickstart Scenario 7.
+**Independent Test**: Inspect header and results - only Calculator works; no save action; tip does not show misleading internal-temp ranges. See quickstart Scenario 7.
 
 ### Implementation for User Story 6
 
@@ -167,7 +167,7 @@
 - [x] T042 [US6] Add generic tip strip below the cards in `src/MeatyTimes.Web/Components/Pages/RoastCalculator.razor` (thermometer reminder; no unsourced °C internal-temp ranges) per `specs/003-calculator-ui-refresh/research.md` decision 9
 - [x] T043 [P] [US6] Restyle `src/MeatyTimes.Web/Components/Pages/Error.razor` and `src/MeatyTimes.Web/Components/Pages/NotFound.razor` without MudBlazor so error pages match the light chrome
 
-**Checkpoint**: All user stories complete — chrome is honest and mockup-faithful
+**Checkpoint**: All user stories complete - chrome is honest and mockup-faithful
 
 ---
 
@@ -187,8 +187,8 @@
 
 ### Phase Dependencies
 
-- **Setup (Phase 1)**: No dependencies — start immediately
-- **Foundational (Phase 2)**: Depends on Phase 1 — **blocks all user stories**
+- **Setup (Phase 1)**: No dependencies - start immediately
+- **Foundational (Phase 2)**: Depends on Phase 1 - **blocks all user stories**
 - **User Stories (Phases 3–8)**: Depend on Phase 2
   - US1–US3 (P1) form the MVP and should land sequentially or with US2/US3 after US1 card shells exist
   - US4 depends on US2 form and US3 results column
@@ -247,9 +247,9 @@ Task T028 → T029 → T030 → T031
 
 1. Complete Phase 1: Setup (Tailwind CLI)
 2. Complete Phase 2: Foundational (remove Mud, header, formatting helpers)
-3. Complete Phase 3: US1 — mockup layout recognisable
-4. Complete Phase 4: US2 — form + calculate
-5. Complete Phase 5: US3 — restyled instructions with full content
+3. Complete Phase 3: US1 - mockup layout recognisable
+4. Complete Phase 4: US2 - form + calculate
+5. Complete Phase 5: US3 - restyled instructions with full content
 6. **STOP and VALIDATE** against quickstart Scenarios 1–3 and visual reference
 7. Deploy/demo if ready
 

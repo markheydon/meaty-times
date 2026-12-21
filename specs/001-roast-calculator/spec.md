@@ -92,7 +92,7 @@ As a home cook using a phone, tablet, or desktop in the kitchen, I want the calc
 
 - **Meat Type**: A supported category of roast (e.g., beef, lamb) with associated cooking rules, applicable doneness options, and supported weight range.
 - **Roast Request**: User inputs comprising meat type, weight (kg), optional doneness, and optional target serving time.
-- **Roasting Instructions**: The calculated output for a roast request—temperature profile, phased cooking durations, total duration, and resting guidance.
+- **Roasting Instructions**: The calculated output for a roast request - temperature profile, phased cooking durations, total duration, and resting guidance.
 - **Cooking Schedule**: A time-based plan derived from roasting instructions and a target serving time, with milestones for start, temperature change, removal, and resting.
 
 ## Success Criteria *(mandatory)*
@@ -112,7 +112,7 @@ As a home cook using a phone, tablet, or desktop in the kitchen, I want the calc
 - The initial meat set covers the five most common UK home-roast joints: beef, lamb, pork, chicken, and turkey.
 - Doneness options for applicable meats follow conventional home-cooking levels (e.g., rare, medium-rare, medium, well-done for beef).
 - Cooking rules are based on documented, project-approved reference sources; provenance will be captured during planning, not in this specification.
-- No user accounts, favourites, history, printable cards, kitchen timers, or recipe notes in v0.1—these are explicitly out of scope.
+- No user accounts, favourites, history, printable cards, kitchen timers, or recipe notes in v0.1 - these are explicitly out of scope.
 - The application is a web experience accessible on mobile, tablet, and desktop; native app distribution is out of scope.
 - Food-safety minimum cooking guidance for poultry and pork takes precedence over user doneness preference where applicable.
 - Single-user, anonymous usage; no personal data storage is required for v0.1.

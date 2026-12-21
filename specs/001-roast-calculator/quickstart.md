@@ -36,7 +36,7 @@ dotnet test tests/MeatyTimes.Web.Tests
 
 ## Validation Scenarios
 
-### Scenario 1: Calculate Beef Instructions (P1 — core flow)
+### Scenario 1: Calculate Beef Instructions (P1 - core flow)
 
 **Goal**: Verify primary calculate flow returns complete instructions.
 
@@ -51,7 +51,7 @@ dotnet test tests/MeatyTimes.Web.Tests
 
 ---
 
-### Scenario 2: Chicken (No Doneness) (P1 — edge case)
+### Scenario 2: Chicken (No Doneness) (P1 - edge case)
 
 **Goal**: Verify doneness is not required for poultry.
 
@@ -65,7 +65,7 @@ dotnet test tests/MeatyTimes.Web.Tests
 
 ---
 
-### Scenario 3: Weight Validation (P1 — error handling)
+### Scenario 3: Weight Validation (P1 - error handling)
 
 **Goal**: Verify actionable validation errors.
 
@@ -78,7 +78,7 @@ dotnet test tests/MeatyTimes.Web.Tests
 
 ---
 
-### Scenario 4: Gammon Calculation (P1 — V1 meat set)
+### Scenario 4: Gammon Calculation (P1 - V1 meat set)
 
 **Goal**: Verify gammon is supported (replaces turkey from original spec).
 
@@ -105,7 +105,7 @@ dotnet test tests/MeatyTimes.Web.Tests
 
 ---
 
-### Scenario 6: Unachievable Serving Time (P2 — edge case)
+### Scenario 6: Unachievable Serving Time (P2 - edge case)
 
 **Goal**: Verify warning when serving time is too soon.
 
@@ -162,7 +162,7 @@ After implementation, these unit tests MUST exist and pass:
 
 ## References
 
-- [spec.md](./spec.md) — feature requirements
-- [data-model.md](./data-model.md) — entity definitions
-- [contracts/roast-api.md](./contracts/roast-api.md) — in-process service contract (`RoastService`)
-- [contracts/ui-contract.md](./contracts/ui-contract.md) — UI behaviour
+- [spec.md](./spec.md) - feature requirements
+- [data-model.md](./data-model.md) - entity definitions
+- [contracts/roast-api.md](./contracts/roast-api.md) - in-process service contract (`RoastService`)
+- [contracts/ui-contract.md](./contracts/ui-contract.md) - UI behaviour

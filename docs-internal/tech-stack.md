@@ -14,6 +14,7 @@ pinned in [Directory.Packages.props](../Directory.Packages.props) and the SDK in
 - .NET SDK 10 (see `global.json`)
 - C# / ASP.NET Core, Blazor Server, Tailwind CSS v4 standalone CLI, Lucide icons
 - .NET Aspire for local orchestration and Azure Container Apps deployment
+  (agent skills: **aspire-skills/aspire** Cursor plugin in [`.cursor/settings.json`](../.cursor/settings.json), not vendored under `.agents/skills/`)
 - OpenTelemetry via `MeatyTimes.ServiceDefaults`
 - Central package management (`Directory.Packages.props`)
 

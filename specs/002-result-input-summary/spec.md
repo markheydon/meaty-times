@@ -71,7 +71,7 @@ As a home cook using the app in the kitchen, I want the input summary to be easy
 
 - **FR-001**: System MUST display an input summary directly above roasting instruction details whenever a successful calculation result is shown.
 - **FR-002**: The input summary MUST include the meat type display name and weight in kilograms that were used for the displayed calculation.
-- **FR-003**: The input summary MUST include doneness when—and only when—the calculated meat type supports doneness selection.
+- **FR-003**: The input summary MUST include doneness when - and only when - the calculated meat type supports doneness selection.
 - **FR-004**: The input summary MUST reflect the values submitted for the most recent successful calculation, not the current live state of the input form.
 - **FR-005**: The input summary MUST update when the user performs a new successful calculation and MUST remain unchanged when the user edits form fields without recalculating.
 - **FR-006**: The input summary MUST use the same user-facing terminology as the input form labels (e.g., "Meat type", "Weight (kg)", "Doneness").

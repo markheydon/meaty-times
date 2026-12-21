@@ -30,7 +30,7 @@ Keep test dependencies to a minimum.
 |-------|---------|---------|
 | Unit | `tests/MeatyTimes.Core.Tests` | Domain logic and cooking calculations |
 | Component | `tests/MeatyTimes.Web.Tests` | Blazor UI outcomes via bunit |
-| End-to-end | Playwright (when required) | Complete user journeys — not a replacement for unit or component tests |
+| End-to-end | Playwright (when required) | Complete user journeys - not a replacement for unit or component tests |
 
 Playwright tests MUST focus on key user journeys and business-critical workflows.
 Prefer a small number of high-value tests over brittle UI coverage.
