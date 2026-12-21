@@ -3,5 +3,7 @@
     "path": "src/MeatyTimes.AppHost/MeatyTimes.AppHost.csproj",
     "language": "csharp"
   },
-  "channel": "stable"
+  "sdk": {
+    "version": "17.0.2"
+  }
 }

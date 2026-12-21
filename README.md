@@ -12,7 +12,7 @@
 [![Last commit](https://img.shields.io/github/last-commit/markheydon/meaty-times/main?style=flat-square)](https://github.com/markheydon/meaty-times/commits/main/)
 
 [![Blazor Server](https://img.shields.io/badge/Blazor-Server-512BD4?logo=blazor&logoColor=white)](https://dotnet.microsoft.com/apps/aspnet/web-apps/blazor)
-[![.NET Aspire](https://img.shields.io/badge/.NET%20Aspire-13.5-512BD4?logo=dotnet)](https://aspire.dev/)
+[![.NET Aspire](https://img.shields.io/badge/.NET%20Aspire-17.0.2-512BD4?logo=dotnet)](https://aspire.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-v4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![xUnit](https://img.shields.io/badge/xUnit-v3-2E9AE2?logo=xunit&logoColor=white)](https://xunit.net/)
 [![Dependabot](https://img.shields.io/badge/dependabot-enabled-025E8C?logo=dependabot&logoColor=white)](.github/dependabot.yml)
@@ -45,7 +45,7 @@ MeatyTimes is built with a modern .NET web stack:
 
 Key package versions currently in use include:
 
-- Aspire Hosting Azure App Containers: 13.6.0
+- Aspire SDK / hosting packages: 17.0.2
 - Tailwind CSS v4 standalone CLI (no Node/npm) at `tools/tailwind/tailwindcss`
 - xUnit v3: 4.0.0
 - bunit: 2.9.0
