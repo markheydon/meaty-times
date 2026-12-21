@@ -36,14 +36,14 @@ Technical approach: extend `RoastResultsDisplay` with input summary rendering; p
 
 | Principle | Pre-Research | Post-Design |
 |-----------|--------------|-------------|
-| **I. Separation of Concerns** | PASS — UI-only; cooking rules stay in Core | PASS — `CalculationInputSummary` is presentation; no domain logic moved |
-| **II. Architectural Discipline** | PASS — Reuses `_lastInput` snapshot; no new API fields or services | PASS — Extends existing component; shared helper only if duplication would remain |
-| **III. Testability** | PASS — Presentation tests planned; no cooking calculation changes | PASS — Component tests for summary visibility, doneness conditional, display names |
-| **IV. Explicit Error Handling** | PASS — No new inputs; existing validation path unchanged | PASS — Summary is read-only; error/empty/in-progress states stay as contracted |
-| **V. User-Facing Consistency** | PASS — Form labels reused; summary above instructions in fixed order | PASS — UI contract defines layout, states, and terminology |
-| **VI. Security by Design** | PASS — No new inputs or endpoints; summary displays already-validated submitted values | PASS — No secrets; read-only display of prior successful input |
-| **VII. Traceability** | PASS — Calculation engine untouched; instructions unchanged | PASS — No rule or algorithm changes |
-| **VIII. Code Quality** | PASS — Label formatting colocated in results component or shared static helper | PASS — `CalculationInputSummary` derivation documented in data model |
+| **I. Separation of Concerns** | PASS  -  UI-only; cooking rules stay in Core | PASS  -  `CalculationInputSummary` is presentation; no domain logic moved |
+| **II. Architectural Discipline** | PASS  -  Reuses `_lastInput` snapshot; no new API fields or services | PASS  -  Extends existing component; shared helper only if duplication would remain |
+| **III. Testability** | PASS  -  Presentation tests planned; no cooking calculation changes | PASS  -  Component tests for summary visibility, doneness conditional, display names |
+| **IV. Explicit Error Handling** | PASS  -  No new inputs; existing validation path unchanged | PASS  -  Summary is read-only; error/empty/in-progress states stay as contracted |
+| **V. User-Facing Consistency** | PASS  -  Form labels reused; summary above instructions in fixed order | PASS  -  UI contract defines layout, states, and terminology |
+| **VI. Security by Design** | PASS  -  No new inputs or endpoints; summary displays already-validated submitted values | PASS  -  No secrets; read-only display of prior successful input |
+| **VII. Traceability** | PASS  -  Calculation engine untouched; instructions unchanged | PASS  -  No rule or algorithm changes |
+| **VIII. Code Quality** | PASS  -  Label formatting colocated in results component or shared static helper | PASS  -  `CalculationInputSummary` derivation documented in data model |
 
 ## Project Structure
 
@@ -52,12 +52,12 @@ Technical approach: extend `RoastResultsDisplay` with input summary rendering; p
 ```text
 specs/002-result-input-summary/
 ├── plan.md              # This file
-├── research.md          # Phase 0 — design decisions
-├── data-model.md        # Phase 1 — presentation model
-├── quickstart.md        # Phase 1 — validation scenarios
+├── research.md          # Phase 0  -  design decisions
+├── data-model.md        # Phase 1  -  presentation model
+├── quickstart.md        # Phase 1  -  validation scenarios
 ├── contracts/
-│   └── ui-contract.md   # Phase 1 — updated UI behaviour
-└── tasks.md             # Phase 2 (/speckit-tasks — not yet created)
+│   └── ui-contract.md   # Phase 1  -  updated UI behaviour
+└── tasks.md             # Phase 2 (/speckit-tasks  -  not yet created)
 ```
 
 ### Source Code (repository root)
@@ -79,7 +79,7 @@ tests/
 └── MeatyTimes.Core.Tests/                 # Unchanged
 ```
 
-**Structure Decision**: All changes confined to `MeatyTimes.Web` plus component tests. No changes to `MeatyTimes.Core`. Parent page already owns `_lastInput` — minimal state wiring.
+**Structure Decision**: All changes confined to `MeatyTimes.Web` plus component tests. No changes to `MeatyTimes.Core`. Parent page already owns `_lastInput`  -  minimal state wiring.
 
 ## Complexity Tracking
 
@@ -87,7 +87,7 @@ tests/
 
 | Violation | Why Needed | Simpler Alternative Rejected Because |
 |-----------|------------|-------------------------------------|
-| — | — | — |
+|  -  |  -  |  -  |
 
 ## Phase 0 & Phase 1 Outputs
 
@@ -104,11 +104,11 @@ tests/
 
 2. **RoastCalculator.razor**: Pass `_lastInput` and `_meats` to `RoastResultsDisplay`. In `HandleCalculate` catch block, only set `_result = null` when there was no prior successful result (or remove unconditional clear entirely and only update on success).
 
-3. **Doneness formatting**: Reuse same mapping as `RoastInputForm.FormatDoneness` — extract to shared static helper if duplication would otherwise occur (single small helper acceptable per Principle II).
+3. **Doneness formatting**: Reuse same mapping as `RoastInputForm.FormatDoneness`  -  extract to shared static helper if duplication would otherwise occur (single small helper acceptable per Principle II).
 
 4. **Tests**: Create `MeatyTimes.Web.Tests` with bUnit + MudBlazor test harness; cover scenarios in [quickstart.md](./quickstart.md) component test checklist.
 
-5. **No API contract**: Skip `contracts/roast-api.md` — no API surface changes.
+5. **No API contract**: Skip `contracts/roast-api.md`  -  no API surface changes.
 
 ## Spec Reconciliation Notes
 

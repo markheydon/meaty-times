@@ -36,14 +36,14 @@ Technical approach: extract cooking-critical logic into a shared `MeatyTimes.Cor
 
 | Principle | Pre-Research | Post-Design |
 |-----------|--------------|-------------|
-| **I. Separation of Concerns** | PASS — Domain logic isolated in `MeatyTimes.Core` | PASS — `RoastCalculator` and `CookingRuleLoader` stay out of the UI |
-| **II. Architectural Discipline** | PASS — JSON file over Azure Storage; single Core library over strategy/factory patterns; Traditional Roast only in V1 | PASS — Complexity Tracking documents deferred abstractions |
-| **III. Testability** | PASS — Unit test plan for all 5 meats, weight boundaries, doneness variants, schedule calculation | PASS — `MeatyTimes.Core.Tests` with outcome-named tests per meat type |
-| **IV. Explicit Error Handling** | PASS — Input validation at service boundary; user-facing errors without stack traces | PASS — Validation rules in data model; `RoastServiceException` for errors |
-| **V. User-Facing Consistency** | PASS — Fixed instruction step order defined in contracts | PASS — UI contract specifies step order and terminology |
-| **VI. Security by Design** | PASS — No secrets in JSON rules; no user data stored | PASS — Validation at the service boundary; no secrets in responses |
-| **VII. Traceability** | PASS — Rules sourced from documented references in `research.md`; provenance field in rule JSON | PASS — Each rule entry includes `source` reference; deterministic engine |
-| **VIII. Code Quality** | PASS — Calculation modules with required comments on rules | PASS — `RoastCalculator`, `CookingRuleLoader`, and rule JSON schema documented |
+| **I. Separation of Concerns** | PASS  -  Domain logic isolated in `MeatyTimes.Core` | PASS  -  `RoastCalculator` and `CookingRuleLoader` stay out of the UI |
+| **II. Architectural Discipline** | PASS  -  JSON file over Azure Storage; single Core library over strategy/factory patterns; Traditional Roast only in V1 | PASS  -  Complexity Tracking documents deferred abstractions |
+| **III. Testability** | PASS  -  Unit test plan for all 5 meats, weight boundaries, doneness variants, schedule calculation | PASS  -  `MeatyTimes.Core.Tests` with outcome-named tests per meat type |
+| **IV. Explicit Error Handling** | PASS  -  Input validation at service boundary; user-facing errors without stack traces | PASS  -  Validation rules in data model; `RoastServiceException` for errors |
+| **V. User-Facing Consistency** | PASS  -  Fixed instruction step order defined in contracts | PASS  -  UI contract specifies step order and terminology |
+| **VI. Security by Design** | PASS  -  No secrets in JSON rules; no user data stored | PASS  -  Validation at the service boundary; no secrets in responses |
+| **VII. Traceability** | PASS  -  Rules sourced from documented references in `research.md`; provenance field in rule JSON | PASS  -  Each rule entry includes `source` reference; deterministic engine |
+| **VIII. Code Quality** | PASS  -  Calculation modules with required comments on rules | PASS  -  `RoastCalculator`, `CookingRuleLoader`, and rule JSON schema documented |
 
 ## Project Structure
 
@@ -52,13 +52,13 @@ Technical approach: extract cooking-critical logic into a shared `MeatyTimes.Cor
 ```text
 specs/001-roast-calculator/
 ├── plan.md              # This file
-├── research.md          # Phase 0 — technology and scope decisions
-├── data-model.md        # Phase 1 — domain entities and validation
-├── quickstart.md        # Phase 1 — validation scenarios and commands
-├── contracts/           # Phase 1 — API and UI contracts
+├── research.md          # Phase 0  -  technology and scope decisions
+├── data-model.md        # Phase 1  -  domain entities and validation
+├── quickstart.md        # Phase 1  -  validation scenarios and commands
+├── contracts/           # Phase 1  -  API and UI contracts
 │   ├── roast-api.md
 │   └── ui-contract.md
-└── tasks.md             # Phase 2 (/speckit-tasks — not yet created)
+└── tasks.md             # Phase 2 (/speckit-tasks  -  not yet created)
 ```
 
 ### Source Code (repository root)
@@ -89,8 +89,8 @@ tests/
 
 | Violation | Why Needed | Simpler Alternative Rejected Because |
 |-----------|------------|-------------------------------------|
-| Separate `MeatyTimes.Core` project | Cooking logic must be unit-tested independently and shared by Web; constitution requires isolated domain modules | Inline logic in Web rejected — untestable without extraction; duplicate rules rejected — violates single source of truth |
-| `CookingMethod` entity in data model (not user-selectable in V1) | Domain model anticipates Traditional/High Heat/Reverse Sear per user input; V1 hard-codes Traditional Roast | Removing entity entirely rejected — would require schema redesign when V2 adds method selection |
+| Separate `MeatyTimes.Core` project | Cooking logic must be unit-tested independently and shared by Web; constitution requires isolated domain modules | Inline logic in Web rejected  -  untestable without extraction; duplicate rules rejected  -  violates single source of truth |
+| `CookingMethod` entity in data model (not user-selectable in V1) | Domain model anticipates Traditional/High Heat/Reverse Sear per user input; V1 hard-codes Traditional Roast | Removing entity entirely rejected  -  would require schema redesign when V2 adds method selection |
 | Azure Storage deferred (user suggested it) | V1 rules are static, small (~5 meats), and change only via deploy | Azure Storage adds infrastructure, secrets, and latency for no V1 user value (Principle II) |
 
 ## Phase 0 & Phase 1 Outputs

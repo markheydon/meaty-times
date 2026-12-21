@@ -1,23 +1,44 @@
 {
-    "name": "Meaty Times",
-    "image": "mcr.microsoft.com/devcontainers/dotnet:dev-10.0-noble",
-    "features": {
-        "ghcr.io/microsoft/aspire-devcontainer-feature/aspire:3": {},
-        "ghcr.io/devcontainers/features/github-cli:1": {},
-        "ghcr.io/devcontainers/features/powershell:2": {},
-        "ghcr.io/devcontainers/features/python:1": {},
-        "ghcr.io/devcontainers-extra/features/uv:1": {}
-    },
-    "postCreateCommand": "dotnet restore",
-    "postStartCommand": "dotnet dev-certs https --trust",
-    "customizations": {
-        "vscode": {
-            "extensions": [
-                "ms-dotnettools.csdevkit",
-                "microsoft-aspire.aspire-vscode",
-                "GitHub.copilot",
-                "GitHub.copilot-chat"
-            ]
-        }
+  "name": "Meaty Times",
+  "image": "mcr.microsoft.com/devcontainers/dotnet:10.0",
+  "features": {
+    "ghcr.io/markheydon/devcontainer-features/aspire-cli:1": {},
+    "ghcr.io/devcontainers/features/docker-in-docker:4": {},
+    "ghcr.io/devcontainers/features/github-cli:1": {},
+    "ghcr.io/devcontainers/features/azure-cli:1": {},
+    "ghcr.io/markheydon/devcontainer-features/spec-kit:1": {},
+    "ghcr.io/markheydon/devcontainer-features/dev-agent-tools:1": {},
+    "ghcr.io/markheydon/devcontainer-features/solo-dev-vault:1": {},
+    "ghcr.io/markheydon/devcontainer-features/cursor-cli:1": {}
+  },
+  "mounts": [
+    {
+      "type": "volume",
+      "source": "x509stores",
+      "target": "/home/vscode/.dotnet/corefx/cryptography/x509stores"
     }
+  ],
+  "hostRequirements": {
+    "cpus": 4,
+    "memory": "8gb",
+    "storage": "32gb"
+  },
+  "onCreateCommand": "bash .devcontainer/setup-dotnet-dev-cert.sh && sudo apt-get update && sudo apt-get install -y libnss3-tools && dotnet restore",
+  "remoteEnv": {
+    "SSL_CERT_DIR": "/usr/lib/ssl/certs:/home/vscode/.aspnet/dev-certs/trust",
+    "CURSOR_API_KEY": "${localEnv:CURSOR_API_KEY}",
+    "GH_TOKEN": "${localEnv:GH_TOKEN}",
+    "GH_HOST": "github.com"
+  },
+  "postStartCommand": "aspire certs trust --non-interactive",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "microsoft-aspire.aspire-vscode",
+        "ms-dotnettools.csdevkit",
+        "GitHub.copilot",
+        "GitHub.copilot-chat"
+      ]
+    }
+  }
 }

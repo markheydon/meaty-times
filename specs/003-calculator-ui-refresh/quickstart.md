@@ -115,7 +115,7 @@ Do **not** add Playwright tests for this feature.
 | 6 Mobile responsive | PASS | `flex-col md:flex-row` grid; no horizontal overflow classes |
 | 7 Header placeholders | PASS | History/Guides/About non-interactive; no Save to History |
 
-Automated: `dotnet test MeatyTimes.slnx` — 48 passed (20 Core, 28 Web).
+Automated: `dotnet test MeatyTimes.slnx`  -  48 passed (20 Core, 28 Web).
 
 ## References
 

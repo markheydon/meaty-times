@@ -75,7 +75,7 @@ Errors: existing weight/doneness/general messages, visible next to the field or 
 | Disclaimer | After success: times are estimates; shape and oven vary |
 | Save to History | **Absent** |
 
-Empty (no snapshot): heading/supporting text only — no invented temperatures or times.
+Empty (no snapshot): heading/supporting text only  -  no invented temperatures or times.
 
 ---
 
@@ -85,7 +85,7 @@ Shown only when the last successful action included a serving time (or an equiva
 
 | State | UI |
 |-------|----------|
-| Achievable | Milestones: start cooking, reduce temperature if applicable, remove from oven, rest begins — local times |
+| Achievable | Milestones: start cooking, reduce temperature if applicable, remove from oven, rest begins  -  local times |
 | Unachievable | Warning + earliest feasible serving time |
 | Error | Actionable message; do not clear a prior good instruction snapshot |
 

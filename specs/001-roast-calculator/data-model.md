@@ -199,7 +199,7 @@ Backwards-calculated timeline from a target serving time.
     {
       "meatType": "beef",
       "cookingMethod": "TraditionalRoast",
-      "source": "BBC Good Food — beef roasting guide",
+      "source": "BBC Good Food  -  beef roasting guide",
       "initialTemperatureC": 220,
       "secondaryTemperatureC": 160,
       "minutesPerKg": 20,

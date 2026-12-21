@@ -47,7 +47,7 @@ Calculates roasting instructions from user inputs.
 |-------|------|----------|-------|
 | `meatType` | string | Yes | One of: `beef`, `lamb`, `pork`, `chicken`, `gammon` |
 | `weightKg` | number | Yes | Positive decimal |
-| `doneness` | string | Conditional | `Rare`, `Medium`, or `WellDone` — required for beef/lamb |
+| `doneness` | string | Conditional | `Rare`, `Medium`, or `WellDone`  -  required for beef/lamb |
 
 Parsed via `RoastRequest.FromInputs` in `MeatyTimes.Core`.
 
@@ -76,7 +76,7 @@ Parsed via `RoastRequest.FromInputs` in `MeatyTimes.Core`.
   "totalCookingMinutes": 40,
   "restingMinutes": 20,
   "totalPreparationMinutes": 60,
-  "source": "BBC Good Food — beef roasting guide"
+  "source": "BBC Good Food  -  beef roasting guide"
 }
 ```
 
@@ -105,7 +105,7 @@ Calculates a backwards cooking schedule from a target serving time.
 | `doneness` | string | Conditional | Same as calculate |
 | `servingTime` | `DateTimeOffset` | Yes | Must be in the future |
 
-### Response (`ScheduleDto`) — achievable
+### Response (`ScheduleDto`)  -  achievable
 
 ```json
 {
@@ -124,7 +124,7 @@ Calculates a backwards cooking schedule from a target serving time.
 }
 ```
 
-### Response — not achievable
+### Response  -  not achievable
 
 ```json
 {

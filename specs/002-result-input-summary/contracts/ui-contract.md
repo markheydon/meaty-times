@@ -11,7 +11,7 @@
 
 ```text
 ┌─────────────────────────────────────────┐
-│  [Form column — unchanged]              │
+│  [Form column  -  unchanged]              │
 │                                         │
 │  ─── Results (after calculate) ───      │
 │  ┌─ Calculation for ─────────────────┐  │
@@ -27,7 +27,7 @@
 │  Resting: 20 minutes                    │
 │  Total preparation: 1 hour              │
 │                                         │
-│  ─── Serve At (optional — unchanged) ─  │
+│  ─── Serve At (optional  -  unchanged) ─  │
 └─────────────────────────────────────────┘
 ```
 
@@ -45,7 +45,7 @@
 | Doneness row | `MudText` | Label "Doneness:" + friendly doneness label; **hidden** when selected meat `supportsDoneness` is false |
 | Instructions | (unchanged) | `MudTimeline`, totals below summary block |
 
-**Summary block title** (optional `MudText Typo.subtitle2`): "Calculation for" or section divider — implementation may use a subtle heading; must not compete with "Roasting instructions" hierarchy.
+**Summary block title** (optional `MudText Typo.subtitle2`): "Calculation for" or section divider  -  implementation may use a subtle heading; must not compete with "Roasting instructions" hierarchy.
 
 ### RoastCalculator.razor (updated)
 

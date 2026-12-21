@@ -13,8 +13,8 @@ All Technical Context unknowns are resolved below. Cooking rules and `RoastServi
 **Rationale**: Project UI rules forbid component libraries. The mockup is a custom layout MudBlazor’s default chrome (drawer, dark theme, Material density) cannot match without fighting the kit. Native controls keep the stack small and testable in bunit via markup.
 
 **Alternatives considered**:
-- Keep MudBlazor and theme it to teal — rejected; still a forbidden kit and a poor match for the mockup header/cards.
-- Mix MudBlazor for pickers only — rejected; same rule and leftover JS/CSS.
+- Keep MudBlazor and theme it to teal  -  rejected; still a forbidden kit and a poor match for the mockup header/cards.
+- Mix MudBlazor for pickers only  -  rejected; same rule and leftover JS/CSS.
 
 ---
 
@@ -33,8 +33,8 @@ Pin the CLI to a Tailwind v4.x standalone release. CI (ubuntu-latest) and this r
 **Rationale**: Matches the project Tailwind build rules exactly. Generated CSS is produced on every Web build so CI does not need Node for styles.
 
 **Alternatives considered**:
-- `Tailwind.Extensions` / `TailwindMerge` NuGet that shells to npm — rejected (Node).
-- Pre-built CDN Tailwind Play — rejected; cannot `@source` Razor, no `@theme` tokens, not the required CLI.
+- `Tailwind.Extensions` / `TailwindMerge` NuGet that shells to npm  -  rejected (Node).
+- Pre-built CDN Tailwind Play  -  rejected; cannot `@source` Razor, no `@theme` tokens, not the required CLI.
 
 ---
 
@@ -45,8 +45,8 @@ Pin the CLI to a Tailwind v4.x standalone release. CI (ubuntu-latest) and this r
 **Rationale**: Icons must be Lucide; no Node. A full icon kit NuGet is unnecessary for ~12 glyphs. Inlined SVG is accessible (`aria-hidden` on decorative icons; labels stay on text).
 
 **Alternatives considered**:
-- Heroicons / Material Icons — rejected; constraint is Lucide.
-- Chart.js icon fonts — rejected; no charts in the existing calculator.
+- Heroicons / Material Icons  -  rejected; constraint is Lucide.
+- Chart.js icon fonts  -  rejected; no charts in the existing calculator.
 
 ---
 
@@ -63,8 +63,8 @@ Style with Tailwind. Validation messages stay next to fields / in an alert regio
 **Rationale**: No component library. Native datetime-local covers “Today, 7:00 PM” intent without a custom calendar widget. Keyboard and mobile pickers come for free.
 
 **Alternatives considered**:
-- Separate date + time inputs matching current MudDatePicker/MudTimePicker — acceptable fallback if datetime-local proves awkward in bunit; prefer one field to match the mockup.
-- Custom calendar widget — rejected as extra complexity (Principle II).
+- Separate date + time inputs matching current MudDatePicker/MudTimePicker  -  acceptable fallback if datetime-local proves awkward in bunit; prefer one field to match the mockup.
+- Custom calendar widget  -  rejected as extra complexity (Principle II).
 
 ---
 
@@ -79,8 +79,8 @@ Schedule milestones render in the results column (restyle of today’s `ServeAtP
 **Rationale**: Spec FR-011 and “no new features / no removals”. One primary action matches the mockup. Domain schedule maths stays in Core via the existing service.
 
 **Alternatives considered**:
-- Keep a separate Plan button styled like the mockup — rejected; two CTAs fight the mockup and are easy to miss.
-- Drop serve-at until a later feature — rejected; that would remove an existing feature.
+- Keep a separate Plan button styled like the mockup  -  rejected; two CTAs fight the mockup and are easy to miss.
+- Drop serve-at until a later feature  -  rejected; that would remove an existing feature.
 
 ---
 
@@ -95,8 +95,8 @@ Schedule milestones render in the results column (restyle of today’s `ServeAtP
 **Rationale**: Spec FR-007 and FR-008. Cooking-critical content cannot be dropped for visual fidelity.
 
 **Alternatives considered**:
-- Show only first-phase temperature as in the PNG — rejected; hides reduce-temperature steps.
-- Put °F conversion in Core — rejected; not a cooking rule (Principle I).
+- Show only first-phase temperature as in the PNG  -  rejected; hides reduce-temperature steps.
+- Put °F conversion in Core  -  rejected; not a cooking rule (Principle I).
 
 ---
 
@@ -123,7 +123,7 @@ Schedule milestones render in the results column (restyle of today’s `ServeAtP
 **Rationale**: Constitution VII (traceability, no magic numbers). Spec FR-015.
 
 **Alternatives considered**:
-- Copy the mockup’s medium beef range verbatim — rejected; misleading for poultry/pork and unsourced.
+- Copy the mockup’s medium beef range verbatim  -  rejected; misleading for poultry/pork and unsourced.
 
 ---
 
@@ -150,7 +150,7 @@ Schedule milestones render in the results column (restyle of today’s `ServeAtP
 
 ## 12. Theme and reconnect UI
 
-**Decision**: Default is the mockup **light** palette (`#005f63` primary, light grey page, tinted results card, pale tip strip). Remove unused dark-mode toggle and Mud theme palettes. `ReconnectModal` is already HTML/CSS/JS — restyle with Tailwind if needed; keep reconnect behaviour.
+**Decision**: Default is the mockup **light** palette (`#005f63` primary, light grey page, tinted results card, pale tip strip). Remove unused dark-mode toggle and Mud theme palettes. `ReconnectModal` is already HTML/CSS/JS  -  restyle with Tailwind if needed; keep reconnect behaviour.
 
 **Rationale**: Spec FR-018.
 

@@ -34,13 +34,13 @@ Defined on `RoastInputForm`. Submitted values for Calculate Times.
 
 ---
 
-### MeatTypeDto / CookingResultDto / PhaseDto / ScheduleDto (existing — unchanged)
+### MeatTypeDto / CookingResultDto / PhaseDto / ScheduleDto (existing  -  unchanged)
 
 `RoastService` DTO shapes stay as they are. UI maps them into rows; it does not recompute minutes or temperatures.
 
 ---
 
-### CalculationInputSummary (existing 002 — retained)
+### CalculationInputSummary (existing 002  -  retained)
 
 Same derivation: last successful `RoastInputModel` + catalog `DisplayName` / `SupportsDoneness`. Serving time is **not** part of the summary unless later specified; this refresh does not require it.
 
@@ -52,7 +52,7 @@ Same derivation: last successful `RoastInputModel` + catalog `DisplayName` / `Su
 
 ---
 
-### TemperatureDisplay (presentation — new)
+### TemperatureDisplay (presentation  -  new)
 
 | Field | Rule |
 |-------|--------|
@@ -63,7 +63,7 @@ Used only in instruction temperature rows. Not stored.
 
 ---
 
-### DurationDisplay (presentation — new)
+### DurationDisplay (presentation  -  new)
 
 | Use | Format |
 |------|--------|
@@ -72,7 +72,7 @@ Used only in instruction temperature rows. Not stored.
 
 ---
 
-### InstructionRow (presentation — new)
+### InstructionRow (presentation  -  new)
 
 One visual row in the results card.
 
@@ -87,7 +87,7 @@ One visual row in the results card.
 
 ---
 
-### HeaderDestination (presentation — new)
+### HeaderDestination (presentation  -  new)
 
 | Id | Working in this release | Interaction |
 |-----|-------------------------|-------------|
@@ -98,7 +98,7 @@ One visual row in the results card.
 
 ---
 
-### TipStrip (presentation — new)
+### TipStrip (presentation  -  new)
 
 Non-blocking copy below the cards. No entity in Core. Copy must not introduce unsourced internal-temperature ranges.
 

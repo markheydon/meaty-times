@@ -1,4 +1,5 @@
 version: 2
+
 updates:
   - package-ecosystem: nuget
     directory: /
@@ -13,6 +14,9 @@ updates:
     assignees:
       - markheydon
     ignore:
+      - dependency-name: "Microsoft.AspNetCore.*"
+        update-types:
+          - version-update:semver-major
       - dependency-name: "Microsoft.Extensions.*"
         update-types:
           - version-update:semver-major
@@ -23,10 +27,17 @@ updates:
       test-packages:
         patterns:
           - xunit*
-          - NSubstitute
+          - NSubstitute*
           - bunit
-          - Microsoft.NET.Test.Sdk
           - coverlet*
+          - Microsoft.NET.Test.Sdk
+          - Microsoft.Testing.*
+        update-types:
+          - minor
+          - patch
+      aspnetcore:
+        patterns:
+          - Microsoft.AspNetCore.*
         update-types:
           - minor
           - patch

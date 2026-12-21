@@ -4,7 +4,7 @@
 
 **Prerequisites**: plan.md, spec.md, research.md, data-model.md, contracts/ui-contract.md, quickstart.md
 
-**Tests**: Included — plan.md specifies bUnit component tests for `RoastResultsDisplay` regression coverage. Presentation-only (no cooking-critical unit tests required).
+**Tests**: Included  -  plan.md specifies bUnit component tests for `RoastResultsDisplay` regression coverage. Presentation-only (no cooking-critical unit tests required).
 
 **Organization**: Tasks grouped by user story for independent implementation and testing.
 
@@ -40,7 +40,7 @@
 - [x] T004 [P] Extract shared doneness and weight display formatting (e.g., `WellDone` → "Well Done", weight `0.0 kg`) into src/MeatyTimes.Web/Components/Roast/RoastDisplayFormatting.cs
 - [x] T005 [P] Update src/MeatyTimes.Web/Components/Roast/RoastInputForm.razor to use RoastDisplayFormatting instead of inline FormatDoneness
 
-**Checkpoint**: Shared formatting ready — summary and form use consistent labels
+**Checkpoint**: Shared formatting ready  -  summary and form use consistent labels
 
 ---
 
@@ -48,7 +48,7 @@
 
 **Goal**: After a successful calculate, the results area shows a read-only summary of meat type, weight, and doneness (when applicable) directly above roasting instructions.
 
-**Independent Test**: Calculate Beef 2.0 kg Medium — summary appears above instructions with correct labels and values. See quickstart Scenario 1 and Scenario 4.
+**Independent Test**: Calculate Beef 2.0 kg Medium  -  summary appears above instructions with correct labels and values. See quickstart Scenario 1 and Scenario 4.
 
 ### Tests for User Story 1 ⚠️
 
@@ -65,7 +65,7 @@
 - [x] T011 [US1] Render labelled input summary block (Meat type, Weight (kg), conditional Doneness) above "Roasting instructions" in src/MeatyTimes.Web/Components/Roast/RoastResultsDisplay.razor per contracts/ui-contract.md
 - [x] T012 [US1] Pass `_lastInput` and `_meats` to RoastResultsDisplay in src/MeatyTimes.Web/Components/Pages/RoastCalculator.razor
 
-**Checkpoint**: User Story 1 complete — summary visible above instructions after successful calculate
+**Checkpoint**: User Story 1 complete  -  summary visible above instructions after successful calculate
 
 ---
 
@@ -73,7 +73,7 @@
 
 **Goal**: Input summary and instructions remain tied to the last successful calculation when the user edits form fields without recalculating; they update together on a new successful calculate; failed recalculates preserve prior results.
 
-**Independent Test**: Calculate Beef 2.0 kg Medium, change form to Chicken 1.5 kg without Calculate — summary still shows Beef 2.0 kg Medium. See quickstart Scenarios 2, 3, and 5.
+**Independent Test**: Calculate Beef 2.0 kg Medium, change form to Chicken 1.5 kg without Calculate  -  summary still shows Beef 2.0 kg Medium. See quickstart Scenarios 2, 3, and 5.
 
 ### Tests for User Story 2 ⚠️
 
@@ -88,7 +88,7 @@
 - [x] T016 [US2] Ensure `_lastInput` is only updated on successful calculate (not on failed attempts) in src/MeatyTimes.Web/Components/Pages/RoastCalculator.razor
 - [x] T017 [US2] Keep existing results and summary visible during loading state (do not hide on recalculate) in src/MeatyTimes.Web/Components/Pages/RoastCalculator.razor per contracts/ui-contract.md States table
 
-**Checkpoint**: User Stories 1 and 2 complete — stale-form confusion fixed end-to-end
+**Checkpoint**: User Stories 1 and 2 complete  -  stale-form confusion fixed end-to-end
 
 ---
 
@@ -96,7 +96,7 @@
 
 **Goal**: Input summary is easy to scan at a glance on mobile and desktop without horizontal scrolling.
 
-**Independent Test**: Viewport 375×667, complete calculate — summary readable above instructions, no horizontal scroll. See quickstart Scenario 6.
+**Independent Test**: Viewport 375×667, complete calculate  -  summary readable above instructions, no horizontal scroll. See quickstart Scenario 6.
 
 ### Implementation for User Story 3
 
@@ -122,18 +122,18 @@
 
 ### Phase Dependencies
 
-- **Setup (Phase 1)**: No dependencies — start immediately
-- **Foundational (Phase 2)**: Depends on Phase 1 — BLOCKS user story implementation
-- **User Story 1 (Phase 3)**: Depends on Phase 2 — MVP display
-- **User Story 2 (Phase 4)**: Depends on Phase 3 — stability builds on summary rendering
-- **User Story 3 (Phase 5)**: Depends on Phase 3 — styles the existing summary block
+- **Setup (Phase 1)**: No dependencies  -  start immediately
+- **Foundational (Phase 2)**: Depends on Phase 1  -  BLOCKS user story implementation
+- **User Story 1 (Phase 3)**: Depends on Phase 2  -  MVP display
+- **User Story 2 (Phase 4)**: Depends on Phase 3  -  stability builds on summary rendering
+- **User Story 3 (Phase 5)**: Depends on Phase 3  -  styles the existing summary block
 - **Polish (Phase 6)**: Depends on Phases 3–5 (minimum Phases 3–4 for MVP)
 
 ### User Story Dependencies
 
-- **User Story 1 (P1)**: After Foundational — no dependency on US2/US3
-- **User Story 2 (P1)**: After US1 — error-handling and stability require summary component to exist
-- **User Story 3 (P2)**: After US1 — responsive styling on summary block; independent of US2
+- **User Story 1 (P1)**: After Foundational  -  no dependency on US2/US3
+- **User Story 2 (P1)**: After US1  -  error-handling and stability require summary component to exist
+- **User Story 3 (P2)**: After US1  -  responsive styling on summary block; independent of US2
 
 ### Within Each User Story
 
@@ -193,8 +193,8 @@ With two developers after Foundational:
 
 ## Notes
 
-- No API or MeatyTimes.Core changes — UI-only feature
+- No API or MeatyTimes.Core changes  -  UI-only feature
 - `_lastInput` snapshot already exists in RoastCalculator.razor; reuse rather than new state
-- ServeAtPlanner unchanged — uses same `_lastInput` without duplicate summary
+- ServeAtPlanner unchanged  -  uses same `_lastInput` without duplicate summary
 - Commit after each task or logical group
 - Stop at US1+US2 checkpoint for MVP demo
