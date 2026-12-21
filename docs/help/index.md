@@ -1,6 +1,6 @@
 ---
 title: Help
-description: How to use Meaty Times  -  meat selection, temperatures, timing, and frequently asked questions.
+description: How to use Meaty Times - meat selection, temperatures, timing, and frequently asked questions.
 permalink: /help/
 ---
 
@@ -22,13 +22,13 @@ Meaty Times supports five common UK home-roast joints:
 
 | Meat | Doneness selector | Typical weight range (kg) |
 |------|-------------------|---------------------------|
-| Beef | Yes  -  Rare, Medium, Well done | 0.5 – 15 |
-| Lamb | Yes  -  Rare, Medium, Well done | 0.5 – 10 |
-| Pork | No  -  cooked through | 0.5 – 12 |
-| Chicken | No  -  cooked through | 0.8 – 8 |
-| Gammon | No  -  cooked through | 0.5 – 10 |
+| Beef | Yes - Rare, Medium, Well done | 0.5 – 15 |
+| Lamb | Yes - Rare, Medium, Well done | 0.5 – 10 |
+| Pork | No - cooked through | 0.5 – 12 |
+| Chicken | No - cooked through | 0.8 – 8 |
+| Gammon | No - cooked through | 0.5 – 10 |
 
-Weight must fall within the allowed range for the selected meat. If your joint is outside the range, the app shows a validation message  -  try the nearest supported weight or split very large joints.
+Weight must fall within the allowed range for the selected meat. If your joint is outside the range, the app shows a validation message - try the nearest supported weight or split very large joints.
 
 **Why is doneness hidden for some meats?** Poultry, pork, and gammon must be cooked through for food safety. Meaty Times does not offer underdone options for those meats.
 
@@ -36,8 +36,8 @@ Weight must fall within the allowed range for the selected meat. If your joint i
 
 Results are shown as numbered steps. Depending on the meat, you may see:
 
-- **Single-temperature roast**  -  one oven setting for the full cooking time (for example pork, chicken, and gammon at 180°C).
-- **Two-phase roast**  -  start at a higher temperature, then reduce the oven for the remaining time (beef and lamb).
+- **Single-temperature roast** - one oven setting for the full cooking time (for example pork, chicken, and gammon at 180°C).
+- **Two-phase roast** - start at a higher temperature, then reduce the oven for the remaining time (beef and lamb).
 
 Each step states the oven temperature in **degrees Celsius** and how long that phase lasts.
 
@@ -51,10 +51,10 @@ Each step states the oven temperature in **degrees Celsius** and how long that p
 
 Timings are calculated from the weight you enter:
 
-- **Per-kilogram rules**  -  each meat type uses a minutes-per-kg rate appropriate to that joint.
-- **Doneness adjustments**  -  for beef and lamb, Rare cooks for less time than Well done; Medium is the baseline.
-- **Resting time**  -  shown separately and included in **Total preparation time** (cooking plus resting).
-- **Limits**  -  very short or very long calculated times are capped to sensible minimums and maximums for home roasting.
+- **Per-kilogram rules** - each meat type uses a minutes-per-kg rate appropriate to that joint.
+- **Doneness adjustments** - for beef and lamb, Rare cooks for less time than Well done; Medium is the baseline.
+- **Resting time** - shown separately and included in **Total preparation time** (cooking plus resting).
+- **Limits** - very short or very long calculated times are capped to sensible minimums and maximums for home roasting.
 
 ### Reading the results
 
@@ -65,7 +65,7 @@ After you calculate, you will see:
 | **Roasting instructions** | Ordered steps with temperature and duration for each phase |
 | **Total cooking** | Time the joint spends in the oven |
 | **Resting time** | Time to rest after removing from the oven before carving |
-| **Total preparation** | Cooking plus resting  -  useful for planning the whole process |
+| **Total preparation** | Cooking plus resting - useful for planning the whole process |
 
 ## Serve at planner
 
@@ -79,7 +79,7 @@ Once you have results, the **Serve at** section lets you work backwards from whe
    - **Remove from oven**
    - **Resting begins**
 
-If the serving time is too soon  -  for example, you would need to have started already  -  the app warns you and may show the **earliest possible** serving time instead.
+If the serving time is too soon - for example, you would need to have started already - the app warns you and may show the **earliest possible** serving time instead.
 
 ## Frequently asked questions
 
@@ -111,6 +111,6 @@ The total preparation time may be longer than the time remaining until your chos
 
 Rules are based on publicly available home-cooking guidance (for example BBC Good Food and NHS food-safety recommendations). Sources are documented in the open-source project for contributors who wish to review or improve them.
 
-### Something looks wrong  -  what should I do?
+### Something looks wrong - what should I do?
 
 Please [open an issue on GitHub](https://github.com/markheydon/meaty-times/issues) with the meat type, weight, doneness (if used), and what you expected versus what you saw. See [Support]({{ '/support/' | relative_url }}) for more options.

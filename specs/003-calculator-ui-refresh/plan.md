@@ -40,14 +40,14 @@ Replace the MudBlazor calculator chrome with the mockup’s light teal two-card 
 
 | Principle | Pre-Research | Post-Design |
 |-----------|--------------|-------------|
-| **I. Separation of Concerns** | PASS  -  restyle Web only; Core owns cooking | PASS  -  °F/duration helpers are presentation; `RoastService` still maps Core DTOs |
-| **II. Architectural Discipline** | PASS  -  no new projects or kits beyond mandated Tailwind CLI | PASS  -  small `LucideIcon` + native fields; no extra abstraction layers |
-| **III. Testability** | PASS  -  bunit rewrite; Core tests untouched | PASS  -  quickstart lists component/helper tests; no cooking-critical Core change so no new red-green Core suite |
-| **IV. Explicit Error Handling** | PASS  -  keep existing error/empty/loading | PASS  -  native fields + alert regions; reconnect modal retained |
-| **V. User-Facing Consistency** | PASS  -  same terms; instruction order preserved | PASS  -  ui-contract keeps 002 summary + phase order; mockup labels mapped |
-| **VI. Security by Design** | PASS  -  no new persistence or auth | PASS  -  same validated inputs; no secrets |
-| **VII. Traceability** | PASS  -  no rule changes | PASS  -  tip strip must not invent internal temperatures |
-| **VIII. Code Quality** | PASS  -  remove Mud dead code; comment Tailwind target | PASS  -  document CLI path, theme tokens, icon vendor licence |
+| **I. Separation of Concerns** | PASS - restyle Web only; Core owns cooking | PASS - °F/duration helpers are presentation; `RoastService` still maps Core DTOs |
+| **II. Architectural Discipline** | PASS - no new projects or kits beyond mandated Tailwind CLI | PASS - small `LucideIcon` + native fields; no extra abstraction layers |
+| **III. Testability** | PASS - bunit rewrite; Core tests untouched | PASS - quickstart lists component/helper tests; no cooking-critical Core change so no new red-green Core suite |
+| **IV. Explicit Error Handling** | PASS - keep existing error/empty/loading | PASS - native fields + alert regions; reconnect modal retained |
+| **V. User-Facing Consistency** | PASS - same terms; instruction order preserved | PASS - ui-contract keeps 002 summary + phase order; mockup labels mapped |
+| **VI. Security by Design** | PASS - no new persistence or auth | PASS - same validated inputs; no secrets |
+| **VII. Traceability** | PASS - no rule changes | PASS - tip strip must not invent internal temperatures |
+| **VIII. Code Quality** | PASS - remove Mud dead code; comment Tailwind target | PASS - document CLI path, theme tokens, icon vendor licence |
 
 ## Project Structure
 
@@ -62,7 +62,7 @@ specs/003-calculator-ui-refresh/
 ├── contracts/
 │   └── ui-contract.md
 ├── visual-reference.jpg
-└── tasks.md                 # /speckit-tasks  -  not created by /speckit-plan
+└── tasks.md                 # /speckit-tasks - not created by /speckit-plan
 ```
 
 ### Source Code (repository root)
@@ -111,7 +111,7 @@ README.md / AGENTS.md               # stack wording
 
 | Violation | Why Needed | Simpler Alternative Rejected Because |
 |-----------|------------|-------------------------------------|
-|  -  |  -  |  -  |
+| - | - | - |
 
 ## Phase 0 & Phase 1 Outputs
 
@@ -128,7 +128,7 @@ README.md / AGENTS.md               # stack wording
 
 2. **Remove MudBlazor**: Package refs, `AddMudServices`, Mud CSS/JS, `_Imports`, theme/drawer. Rewrite every `Mud*` usage in calculator, layout, Error/NotFound as needed.
 
-3. **Primitives**: Project-specific pieces only  -  header, cards, labelled fields, primary button, alert, instruction row, `LucideIcon`. HTML + Tailwind only.
+3. **Primitives**: Project-specific pieces only - header, cards, labelled fields, primary button, alert, instruction row, `LucideIcon`. HTML + Tailwind only.
 
 4. **Form**: Meat, weight+kg, doneness, optional datetime-local, Calculate Times. Extend `RoastInputModel` with optional `ServingTime`. Parent calls `Calculate` then `PlanSchedule` when time is set.
 
@@ -136,7 +136,7 @@ README.md / AGENTS.md               # stack wording
 
 6. **Tests**: Drop Mud from Web.Tests; keep summary assertions; add formatting helper tests; keep `RoastServiceTests`. No Playwright. No AppHost tests.
 
-7. **Docs**: tech-stack, README, AGENTS  -  Blazor Server + Tailwind v4 CLI + Lucide; not MudBlazor.
+7. **Docs**: tech-stack, README, AGENTS - Blazor Server + Tailwind v4 CLI + Lucide; not MudBlazor.
 
 8. **Out of scope**: History/Guides/About pages, persistence, Chart.js, Core rule edits, new meats.
 

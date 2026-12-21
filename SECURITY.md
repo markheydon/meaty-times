@@ -30,7 +30,7 @@ Please include:
 - **Acknowledgement** within a reasonable timeframe (typically a few business days)
 - **Assessment** of severity and affected scope
 - **Fix or mitigation** on `main` where appropriate, with credit given unless you prefer to remain anonymous
-- **Coordinated disclosure** — please allow time to address the issue before public disclosure
+- **Coordinated disclosure** - please allow time to address the issue before public disclosure
 
 ## Out of Scope
 

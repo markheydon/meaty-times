@@ -8,7 +8,7 @@ Meaty Times is maintained in the open. Whether you have found a bug, have an ide
 
 ## Get help using the app
 
-Start with the [Help guide]({{ '/help/' | relative_url }})  -  it covers meat selection, temperatures, timing, serve-at planning, and common questions.
+Start with the [Help guide]({{ '/help/' | relative_url }}) - it covers meat selection, temperatures, timing, serve-at planning, and common questions.
 
 If you are still stuck, [search existing issues](https://github.com/markheydon/meaty-times/issues) on GitHub in case someone has already asked the same question.
 
@@ -25,7 +25,7 @@ Found incorrect timings, a confusing message, or something that does not work?
    - Serving time (if using **Serve at**)
    - Browser and device (if relevant)
 
-Please do not include personal information you do not want to be public  -  issues are visible to everyone.
+Please do not include personal information you do not want to be public - issues are visible to everyone.
 
 ## Request an enhancement
 
@@ -43,7 +43,7 @@ Do **not** report security vulnerabilities in public issues. Follow the process 
 
 ## Contribute to the project
 
-Contributions are welcome  -  code, tests, documentation, and cooking-rule improvements.
+Contributions are welcome - code, tests, documentation, and cooking-rule improvements.
 
 | Resource | Description |
 |----------|-------------|
@@ -59,9 +59,9 @@ Cooking-rule changes should include a documented source and unit tests. See `CON
 
 | Site | Audience |
 |------|----------|
-| **This site** | End users  -  help, privacy, support |
-| [Repository README](https://github.com/markheydon/meaty-times#readme) | Developers  -  stack, architecture, local run |
-| [`docs-internal/`](https://github.com/markheydon/meaty-times/tree/main/docs-internal) | Contributors  -  internal technical notes |
+| **This site** | End users - help, privacy, support |
+| [Repository README](https://github.com/markheydon/meaty-times#readme) | Developers - stack, architecture, local run |
+| [`docs-internal/`](https://github.com/markheydon/meaty-times/tree/main/docs-internal) | Contributors - internal technical notes |
 
 ## Licence
 

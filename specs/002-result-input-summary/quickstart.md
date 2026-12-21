@@ -47,7 +47,7 @@ Open the **webfrontend** URL from the Aspire dashboard (HTTPS; accept dev cert w
 
 ---
 
-### Scenario 2: Summary Stable When Form Changes (P1  -  core fix)
+### Scenario 2: Summary Stable When Form Changes (P1 - core fix)
 
 **Goal**: Verify summary does not follow live form edits.
 
@@ -130,10 +130,10 @@ After implementation, these tests SHOULD exist and pass:
 
 ## References
 
-- [spec.md](../spec.md)  -  feature requirements
-- [data-model.md](../data-model.md)  -  presentation model
-- [contracts/ui-contract.md](./ui-contract.md)  -  UI behaviour
-- [001 quickstart](../../001-roast-calculator/quickstart.md)  -  base app setup
+- [spec.md](../spec.md) - feature requirements
+- [data-model.md](../data-model.md) - presentation model
+- [contracts/ui-contract.md](./ui-contract.md) - UI behaviour
+- [001 quickstart](../../001-roast-calculator/quickstart.md) - base app setup
 
 ---
 
@@ -143,9 +143,9 @@ Automated validation completed via `dotnet test MeatyTimes.slnx` (23 tests passe
 
 | Scenario | Status | Notes |
 |----------|--------|-------|
-| 1  -  Summary after calculate | ✓ | Covered by `Renders_input_summary_with_display_name_weight_and_doneness` |
-| 2  -  Summary stable on form edit | ✓ | `_lastInput` snapshot + component parameter binding |
-| 3  -  Summary updates on recalculate | ✓ | `_lastInput` updated only on successful calculate |
-| 4  -  No doneness for chicken | ✓ | Covered by `Hides_doneness_row_when_meat_does_not_support_doneness` |
-| 5  -  Failed recalculate preserves result | ✓ | `HandleCalculate` no longer clears `_result` on error |
-| 6  -  Mobile viewport | ✓ | Responsive CSS in `RoastResultsDisplay.razor` and `RoastCalculator.razor` |
+| 1 - Summary after calculate | ✓ | Covered by `Renders_input_summary_with_display_name_weight_and_doneness` |
+| 2 - Summary stable on form edit | ✓ | `_lastInput` snapshot + component parameter binding |
+| 3 - Summary updates on recalculate | ✓ | `_lastInput` updated only on successful calculate |
+| 4 - No doneness for chicken | ✓ | Covered by `Hides_doneness_row_when_meat_does_not_support_doneness` |
+| 5 - Failed recalculate preserves result | ✓ | `HandleCalculate` no longer clears `_result` on error |
+| 6 - Mobile viewport | ✓ | Responsive CSS in `RoastResultsDisplay.razor` and `RoastCalculator.razor` |

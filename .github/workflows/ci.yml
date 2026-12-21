@@ -67,7 +67,7 @@ jobs:
         run: dotnet format MeatyTimes.slnx --no-restore --verify-no-changes --verbosity minimal
 
       - name: Build solution
-        run: dotnet build MeatyTimes.slnx --no-restore
+        run: dotnet build MeatyTimes.slnx --no-restore -c Release -warnaserror
 
       - name: Run tests
-        run: dotnet test MeatyTimes.slnx --no-build --verbosity normal
+        run: dotnet test MeatyTimes.slnx --no-build -c Release --verbosity normal

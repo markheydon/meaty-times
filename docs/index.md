@@ -4,17 +4,17 @@ description: Meaty Times helps home cooks calculate roasting instructions and pl
 permalink: /
 ---
 
-Meaty Times is a free, simple cooking assistant for roasting joints of meat. Tell it what you are cooking, how much it weighs, and how you like it done  -  and it gives you clear oven temperatures, cooking times, resting guidance, and optional serve-at scheduling so your roast is ready when you want to eat.
+Meaty Times is a free, simple cooking assistant for roasting joints of meat. Tell it what you are cooking, how much it weighs, and how you like it done - and it gives you clear oven temperatures, cooking times, resting guidance, and optional serve-at scheduling so your roast is ready when you want to eat.
 
 [Try Meaty Times](https://webfrontend.yellowcoast-79687552.ukwest.azurecontainerapps.io/)
 
 ## Why use Meaty Times?
 
-- **No accounts**  -  open the calculator and get answers straight away.
-- **Clear instructions**  -  step-by-step temperatures, phased cooking where needed, resting time, and total preparation time in one view.
-- **Food-safe defaults**  -  poultry, pork, and gammon use fully-cooked guidance; you are not asked to pick an unsafe doneness.
-- **Plan around your meal**  -  optional backwards scheduling from a target serving time.
-- **Works on any device**  -  designed for phones, tablets, and desktops.
+- **No accounts** - open the calculator and get answers straight away.
+- **Clear instructions** - step-by-step temperatures, phased cooking where needed, resting time, and total preparation time in one view.
+- **Food-safe defaults** - poultry, pork, and gammon use fully-cooked guidance; you are not asked to pick an unsafe doneness.
+- **Plan around your meal** - optional backwards scheduling from a target serving time.
+- **Works on any device** - designed for phones, tablets, and desktops.
 
 ## What you can do
 
@@ -29,7 +29,7 @@ Supported meats in the current release: **beef**, **lamb**, **pork**, **chicken*
 
 ## See it in action
 
-![Meaty Times roast input form  -  meat type, weight, and doneness fields]({{ '/assets/images/calculator-form.png' | relative_url }})
+![Meaty Times roast input form - meat type, weight, and doneness fields]({{ '/assets/images/calculator-form.png' | relative_url }})
 
 *Enter your roast details and tap **Calculate**.*
 

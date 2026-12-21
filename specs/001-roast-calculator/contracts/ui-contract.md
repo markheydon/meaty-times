@@ -113,5 +113,5 @@
 
 ## Navigation
 
-- `/`  -  Roast Calculator (primary and only feature page in V1)
+- `/` - Roast Calculator (primary and only feature page in V1)
 - Remove starter Counter and Weather pages from nav (or hide in V1)
