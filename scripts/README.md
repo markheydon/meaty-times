@@ -5,6 +5,7 @@
 | Script | Purpose |
 | --- | --- |
 | [`verify-no-em-dash.sh`](verify-no-em-dash.sh) | CI and local check for em dashes in scoped markdown |
+| [`export-dev-cert-for-windows-host.sh`](export-dev-cert-for-windows-host.sh) | Export trusted ASP.NET HTTPS dev cert for Windows host trust (writes under `.local/`, gitignored) |
 
 | Script | Purpose |
 | --- | --- |
