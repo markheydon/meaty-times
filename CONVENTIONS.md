@@ -32,7 +32,7 @@ This repo uses **Aspire** (AppHost) and **Spec Kit** (`.specify/`, `.cursor/skil
 
 ## Target framework
 
-- Default **`net10.0`** (.NET 10 LTS) on new projects; pin the SDK band in `global.json` with `rollForward: latestPatch`.
+- Default **`net10.0`** (.NET 10 LTS) on new projects; pin the SDK band in `global.json` with `rollForward: latestFeature` (allows newer feature-band SDKs on the same major).
 - Multi-target older runtimes only when a shipped package needs it - add an ADR in that repository.
 
 ---
