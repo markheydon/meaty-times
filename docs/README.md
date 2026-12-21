@@ -15,6 +15,7 @@ This folder is the **published source** for the Meaty Times end-user documentati
 | Location | Purpose |
 |----------|---------|
 | [`docs-internal/`](../docs-internal/) | Internal developer documentation |
+| [`GOALS.md`](../GOALS.md), [`SCOPE.md`](../SCOPE.md) | Product intent and boundaries for contributors |
 | [`README.md`](../README.md) | Repository overview and local development |
 | [`CONTRIBUTING.md`](../CONTRIBUTING.md) | How to contribute |
 | [`specs/`](../specs/) | Feature specifications and plans |

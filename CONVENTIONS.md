@@ -23,7 +23,8 @@ tests/
 └── MeatyTimes.Web.Tests/
 
 specs/                        # Spec Kit feature specs
-docs-internal/                # product scope, tech stack, testing standards
+docs-internal/                # product scope detail, tech stack, testing standards
+GOALS.md, SCOPE.md            # product intent and boundaries (docs-internal expands scope)
 ```
 
 This repo uses **Aspire** (AppHost) and **Spec Kit** (`.specify/`, `.cursor/skills/speckit-*`, `specs/`). Update this section when layout changes.

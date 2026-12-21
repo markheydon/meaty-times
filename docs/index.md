@@ -20,18 +20,20 @@ Meaty Times is a free, simple cooking assistant for roasting joints of meat. Tel
 
 | Feature | Description |
 |---------|-------------|
-| **Roast calculator** | Select meat type, enter weight in kilograms, choose doneness where it applies, and calculate instructions. |
+| **Roast calculator** | **Your Roast** panel: meat type, weight in kilograms, optional doneness, optional serving time, then **Calculate Times**. |
+| **Results summary** | After a successful calculation, see meat, weight, and doneness above the instruction rows (stable while you edit the form). |
 | **Two-phase roasting** | For beef and lamb, get a high initial temperature then a reduce-to step when the recipe calls for it. |
 | **Resting time** | Every result includes how long to rest the joint before carving. |
-| **Serve at planner** | After calculating, enter when you want to serve and see clock times for when to start, change temperature, remove from the oven, and begin resting. |
+| **Serve at planner** | Set **Serve at** before calculating to see clock times for when to start, change temperature, remove from the oven, and begin resting. |
+| **Temperature display** | Celsius in results with Fahrenheit equivalents for oven settings. |
 
-Supported meats in the current release: **beef**, **lamb**, **pork**, **chicken**, and **gammon**. Measurements use **kilograms** and **degrees Celsius**.
+Supported meats in the current release: **beef**, **lamb**, **pork**, **chicken**, and **gammon**. Weight uses **kilograms**; oven temperatures show **Celsius** and **Fahrenheit**.
 
 ## See it in action
 
 ![Meaty Times roast input form - meat type, weight, and doneness fields]({{ '/assets/images/calculator-form.png' | relative_url }})
 
-*Enter your roast details and tap **Calculate**.*
+*Enter your roast details and tap **Calculate Times**.*
 
 ![Meaty Times roasting instructions with step-by-step temperatures and times]({{ '/assets/images/calculator-results.png' | relative_url }})
 

@@ -2,6 +2,11 @@
 
 This directory contains internal documentation for developers and contributors. It includes technical details, implementation guides, and other resources that are not intended for end-users.
 
+Repository intent and boundaries at the root:
+
+- [GOALS.md](../GOALS.md) - why MeatyTimes exists, success criteria, documentation audiences.
+- [SCOPE.md](../SCOPE.md) - in-scope product and repository work.
+
 Available internal documentation includes:
 
 - [Tech stack](tech-stack.md) - .NET / Aspire / Blazor layout and runtime conventions (not constitution).

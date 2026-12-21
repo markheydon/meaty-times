@@ -9,10 +9,10 @@ This guide explains how to use the Meaty Times roast calculator and serve-at pla
 ## Getting started
 
 1. Open the [Meaty Times](https://webfrontend.yellowcoast-79687552.ukwest.azurecontainerapps.io/) web app.
-2. On the main **Roast details** form, choose your **meat type** and enter the **weight in kilograms**.
+2. In the **Your Roast** panel, choose your **meat type** and enter the **weight in kilograms**.
 3. If **Doneness** appears, select how you would like the joint cooked.
-4. Tap **Calculate** to see roasting instructions.
-5. Optionally, use **Serve at** below the results to plan clock times around a target serving time.
+4. Optionally, set **Serve at** to a date and time when you want to eat.
+5. Tap **Calculate Times** to see roasting instructions (and a backwards schedule when **Serve at** is set).
 
 No account or sign-in is required.
 
@@ -39,7 +39,7 @@ Results are shown as numbered steps. Depending on the meat, you may see:
 - **Single-temperature roast** - one oven setting for the full cooking time (for example pork, chicken, and gammon at 180°C).
 - **Two-phase roast** - start at a higher temperature, then reduce the oven for the remaining time (beef and lamb).
 
-Each step states the oven temperature in **degrees Celsius** and how long that phase lasts.
+Each step states the oven temperature in **degrees Celsius** (with a **Fahrenheit** equivalent shown underneath) and how long that phase lasts.
 
 ### Food safety
 
@@ -58,26 +58,24 @@ Timings are calculated from the weight you enter:
 
 ### Reading the results
 
-After you calculate, you will see:
+After a successful calculation, the **Roasting Instructions** panel shows:
 
 | Field | Meaning |
 |-------|---------|
-| **Roasting instructions** | Ordered steps with temperature and duration for each phase |
+| **Input summary** | Meat type, weight, and doneness (when used) for the last successful calculation - it stays visible while you edit the form |
+| **Roasting instructions** | Ordered steps with temperature (°C and °F) and duration for each phase |
+| **Rest time** | Time to rest after removing from the oven before carving |
 | **Total cooking** | Time the joint spends in the oven |
-| **Resting time** | Time to rest after removing from the oven before carving |
 | **Total preparation** | Cooking plus resting - useful for planning the whole process |
 
 ## Serve at planner
 
-Once you have results, the **Serve at** section lets you work backwards from when you want to eat:
+Set **Serve at** in the **Your Roast** panel before you tap **Calculate Times**. When a valid serving time is set, the app works backwards from when you want to eat and shows a **Schedule** below the results when the time is achievable:
 
-1. Choose a **date** and **time** for serving.
-2. Tap **Plan**.
-3. Review the schedule milestones:
-   - **Start cooking**
-   - **Reduce temperature** (only when a two-phase roast applies)
-   - **Remove from oven**
-   - **Resting begins**
+- **Start cooking**
+- **Reduce temperature** (only when a two-phase roast applies)
+- **Remove from oven**
+- **Resting begins**
 
 If the serving time is too soon - for example, you would need to have started already - the app warns you and may show the **earliest possible** serving time instead.
 
@@ -93,7 +91,7 @@ The calculator does not store your roast details or personal information. Each c
 
 ### What units does Meaty Times use?
 
-The current version uses **kilograms** for weight and **degrees Celsius** for oven temperatures. Imperial units may be added in a future release.
+Enter weight in **kilograms**. Oven settings are shown in **degrees Celsius**, with a **Fahrenheit** equivalent next to each temperature in the results. Pounds and ounces for weight are not supported in the current release.
 
 ### Can I use Meaty Times offline?
 

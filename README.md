@@ -28,9 +28,7 @@ MeatyTimes is a simple cooking assistant for roasting joints of meat. It turns m
 
 ## Project Name and Description
 
-MeatyTimes is a lightweight web app for home cooks who want reliable roasting guidance without searching cookbooks or the web. The current scope is centred on the roast calculator experience described in [specs/001-roast-calculator/spec.md](specs/001-roast-calculator/spec.md): support for beef, lamb, pork, chicken, and gammon; weight-based calculations; doneness handling where appropriate; and a responsive experience for mobile, tablet, and desktop.
-
-Later features add an input summary above results so instructions stay tied to the last calculation ([specs/002-result-input-summary](specs/002-result-input-summary)) and a refreshed calculator UI with a light teal-and-white layout ([specs/003-calculator-ui-refresh](specs/003-calculator-ui-refresh)).
+MeatyTimes is a lightweight web app for home cooks who want reliable roasting guidance without searching cookbooks or the web. Scope and intent: [SCOPE.md](SCOPE.md) and [GOALS.md](GOALS.md). The roast calculator ([specs/001-roast-calculator/spec.md](specs/001-roast-calculator/spec.md)) supports beef, lamb, pork, chicken, and gammon; weight-based calculations; doneness where appropriate; an input summary above results ([specs/002-result-input-summary](specs/002-result-input-summary)); and a responsive light teal-and-white UI ([specs/003-calculator-ui-refresh](specs/003-calculator-ui-refresh)).
 
 ## Technology Stack
 

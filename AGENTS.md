@@ -14,7 +14,7 @@ Read before non-trivial changes:
 - `.specify/memory/constitution.md` - when present and you are doing Spec Kit feature work (principles and quality gates)
 <!-- END STACK:SPECKIT -->
 
-Until product `GOALS.md` and `SCOPE.md` exist, use `docs-internal/` (for example `product-scope.md`, `tech-stack.md`, `testing-standards.md`).
+Extended product context also lives in `docs-internal/` (`product-scope.md`, `tech-stack.md`, `testing-standards.md`).
 
 ## Cursor Cloud specific instructions
 
